@@ -1,0 +1,16 @@
+{
+  "name": "humanizer-skill",
+  "owner": {
+    "name": "Sebastian"
+  },
+  "metadata": {
+    "description": "The Humanizer skill for Claude: rewrites that read as written by a person and keep every fact."
+  },
+  "plugins": [
+    {
+      "name": "humanizer",
+      "source": "./plugin",
+      "description": "Rewrites English and German texts (including Swiss Standard German) so they read as written by a person, without changing their facts."
+    }
+  ]
+}

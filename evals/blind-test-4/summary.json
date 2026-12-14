@@ -1,0 +1,416 @@
+[
+ {
+  "id": "20",
+  "genre": "report",
+  "lang": "en",
+  "judges": [
+   {
+    "judge": "opus",
+    "skill_is": "B",
+    "natural": "base",
+    "overall": "base",
+    "fidelity": "tie",
+    "more_suspicious": "skill",
+    "skill_natural": 5,
+    "base_natural": 6,
+    "skill_fidelity": 6,
+    "base_fidelity": 6,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   },
+   {
+    "judge": "sonnet",
+    "skill_is": "A",
+    "natural": "base",
+    "overall": "base",
+    "fidelity": "tie",
+    "more_suspicious": "skill",
+    "skill_natural": 5,
+    "base_natural": 6,
+    "skill_fidelity": 6,
+    "base_fidelity": 6,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   }
+  ],
+  "postcheck": {
+   "skill": {
+    "fidelity_result": "REVIEW",
+    "lost": 0,
+    "added": 0,
+    "words_before": 199,
+    "words_after": 198,
+    "unchanged_sentences": {
+     "kept": 9,
+     "sentences_after": 15,
+     "sentences_before": 11,
+     "share": 0.6
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   },
+   "base": {
+    "fidelity_result": "REVIEW",
+    "lost": 0,
+    "added": 0,
+    "words_before": 199,
+    "words_after": 210,
+    "unchanged_sentences": {
+     "kept": 8,
+     "sentences_after": 15,
+     "sentences_before": 11,
+     "share": 0.53
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   }
+  }
+ },
+ {
+  "id": "21",
+  "genre": "web",
+  "lang": "de-ch",
+  "judges": [
+   {
+    "judge": "opus",
+    "skill_is": "A",
+    "natural": "base",
+    "overall": "skill",
+    "fidelity": "skill",
+    "more_suspicious": "skill",
+    "skill_natural": 5,
+    "base_natural": 6,
+    "skill_fidelity": 6,
+    "base_fidelity": 4,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   },
+   {
+    "judge": "sonnet",
+    "skill_is": "B",
+    "natural": "skill",
+    "overall": "skill",
+    "fidelity": "skill",
+    "more_suspicious": "tie",
+    "skill_natural": 5.5,
+    "base_natural": 5,
+    "skill_fidelity": 6.5,
+    "base_fidelity": 4.5,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   }
+  ],
+  "postcheck": {
+   "skill": {
+    "fidelity_result": "REVIEW",
+    "lost": 2,
+    "added": 2,
+    "words_before": 92,
+    "words_after": 88,
+    "unchanged_sentences": {
+     "kept": 2,
+     "sentences_after": 7,
+     "sentences_before": 7,
+     "share": 0.29
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   },
+   "base": {
+    "fidelity_result": "REVIEW",
+    "lost": 7,
+    "added": 1,
+    "words_before": 92,
+    "words_after": 68,
+    "unchanged_sentences": {
+     "kept": 1,
+     "sentences_after": 5,
+     "sentences_before": 7,
+     "share": 0.2
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   }
+  }
+ },
+ {
+  "id": "22",
+  "genre": "email",
+  "lang": "en",
+  "judges": [
+   {
+    "judge": "opus",
+    "skill_is": "B",
+    "natural": "base",
+    "overall": "base",
+    "fidelity": "skill",
+    "more_suspicious": "skill",
+    "skill_natural": 5,
+    "base_natural": 6,
+    "skill_fidelity": 6,
+    "base_fidelity": 5,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   },
+   {
+    "judge": "sonnet",
+    "skill_is": "A",
+    "natural": "base",
+    "overall": "base",
+    "fidelity": "tie",
+    "more_suspicious": "skill",
+    "skill_natural": 5.5,
+    "base_natural": 6.3,
+    "skill_fidelity": 6,
+    "base_fidelity": 6,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   }
+  ],
+  "postcheck": {
+   "skill": {
+    "fidelity_result": "REVIEW",
+    "lost": 0,
+    "added": 0,
+    "words_before": 52,
+    "words_after": 46,
+    "unchanged_sentences": {
+     "kept": 0,
+     "sentences_after": 3,
+     "sentences_before": 5,
+     "share": 0.0
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   },
+   "base": {
+    "fidelity_result": "REVIEW",
+    "lost": 0,
+    "added": 1,
+    "words_before": 52,
+    "words_after": 38,
+    "unchanged_sentences": {
+     "kept": 0,
+     "sentences_after": 3,
+     "sentences_before": 5,
+     "share": 0.0
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   }
+  }
+ },
+ {
+  "id": "23",
+  "genre": "email",
+  "lang": "de",
+  "judges": [
+   {
+    "judge": "opus",
+    "skill_is": "A",
+    "natural": "base",
+    "overall": "base",
+    "fidelity": "tie",
+    "more_suspicious": "skill",
+    "skill_natural": 5,
+    "base_natural": 6,
+    "skill_fidelity": 6,
+    "base_fidelity": 6,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   },
+   {
+    "judge": "sonnet",
+    "skill_is": "B",
+    "natural": "base",
+    "overall": "base",
+    "fidelity": "skill",
+    "more_suspicious": "skill",
+    "skill_natural": 5,
+    "base_natural": 5.5,
+    "skill_fidelity": 6,
+    "base_fidelity": 5.5,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   }
+  ],
+  "postcheck": {
+   "skill": {
+    "fidelity_result": "REVIEW",
+    "lost": 6,
+    "added": 0,
+    "words_before": 136,
+    "words_after": 113,
+    "unchanged_sentences": {
+     "kept": 2,
+     "sentences_after": 9,
+     "sentences_before": 11,
+     "share": 0.22
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   },
+   "base": {
+    "fidelity_result": "REVIEW",
+    "lost": 4,
+    "added": 1,
+    "words_before": 136,
+    "words_after": 112,
+    "unchanged_sentences": {
+     "kept": 2,
+     "sentences_after": 10,
+     "sentences_before": 11,
+     "share": 0.2
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   }
+  }
+ },
+ {
+  "id": "24",
+  "genre": "academic",
+  "lang": "en",
+  "judges": [
+   {
+    "judge": "opus",
+    "skill_is": "B",
+    "natural": "skill",
+    "overall": "skill",
+    "fidelity": "base",
+    "more_suspicious": "base",
+    "skill_natural": 6,
+    "base_natural": 5,
+    "skill_fidelity": 6,
+    "base_fidelity": 7,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   },
+   {
+    "judge": "sonnet",
+    "skill_is": "A",
+    "natural": "tie",
+    "overall": "tie",
+    "fidelity": "base",
+    "more_suspicious": "tie",
+    "skill_natural": 5.5,
+    "base_natural": 5.5,
+    "skill_fidelity": 6.5,
+    "base_fidelity": 7,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   }
+  ],
+  "postcheck": {
+   "skill": {
+    "fidelity_result": "PASS",
+    "lost": 0,
+    "added": 0,
+    "words_before": 194,
+    "words_after": 187,
+    "unchanged_sentences": {
+     "kept": 5,
+     "sentences_after": 8,
+     "sentences_before": 8,
+     "share": 0.62
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   },
+   "base": {
+    "fidelity_result": "PASS",
+    "lost": 0,
+    "added": 0,
+    "words_before": 194,
+    "words_after": 194,
+    "unchanged_sentences": {
+     "kept": 8,
+     "sentences_after": 8,
+     "sentences_before": 8,
+     "share": 1.0
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   }
+  }
+ },
+ {
+  "id": "25",
+  "genre": "report",
+  "lang": "de-ch",
+  "judges": [
+   {
+    "judge": "opus",
+    "skill_is": "A",
+    "natural": "base",
+    "overall": "base",
+    "fidelity": "tie",
+    "more_suspicious": "skill",
+    "skill_natural": 5,
+    "base_natural": 6,
+    "skill_fidelity": 6,
+    "base_fidelity": 6,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   },
+   {
+    "judge": "sonnet",
+    "skill_is": "B",
+    "natural": "base",
+    "overall": "base",
+    "fidelity": "tie",
+    "more_suspicious": "skill",
+    "skill_natural": 5,
+    "base_natural": 6,
+    "skill_fidelity": 6,
+    "base_fidelity": 6,
+    "n_invented_skill": 0,
+    "n_invented_base": 0
+   }
+  ],
+  "postcheck": {
+   "skill": {
+    "fidelity_result": "REVIEW",
+    "lost": 2,
+    "added": 0,
+    "words_before": 76,
+    "words_after": 69,
+    "unchanged_sentences": {
+     "kept": 3,
+     "sentences_after": 8,
+     "sentences_before": 8,
+     "share": 0.38
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   },
+   "base": {
+    "fidelity_result": "REVIEW",
+    "lost": 4,
+    "added": 0,
+    "words_before": 76,
+    "words_after": 75,
+    "unchanged_sentences": {
+     "kept": 3,
+     "sentences_after": 8,
+     "sentences_before": 8,
+     "share": 0.38
+    },
+    "markers": 0,
+    "tables_identical": true,
+    "code_identical": true
+   }
+  }
+ }
+]

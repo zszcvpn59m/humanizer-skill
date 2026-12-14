@@ -1,0 +1,83 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 4.5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped 'Revenue growth is real' from the summary, so the summary no longer balances the cost and returns concerns with a clear statement that the growth is genuine.",
+   "Dropped the opening judgment 'solid top-line growth along with clear signs that the growth is getting more expensive'. The 'we sold more, but each sale cost more to win' line moved up in its place, so the 'solid' assessment is lost.",
+   "Revenue: dropped 'That is a meaningful increase'.",
+   "New product lines: deleted the whole sentence calling the launch a strategic step that broadens the offer and creates new reasons for customers to buy. The section is now only the tracking recommendation.",
+   "Outlook: deleted 'The business is growing, but the quality of that growth needs work'. The outlook is now only the conditional sentence.",
+   "Replaced the evaluative finding headlines ('Revenue growth remained healthy', 'Returns rose sharply', 'Customer acquisition became more expensive', 'Product range expanded', 'The warehouse move is delayed to Q1') with neutral topic headings, losing 'healthy' and 'sharply' (B does the same).",
+   "Moved three recommendations out of their sections into a bulleted Q4 priorities list in the summary: the returns breakdown by product line and reason, the CAC versus customer lifetime value comparison by channel with the budget shift, and the Q1 timeline with milestones plus the Q4 contingency plan. The content is kept, but its place and form changed (the prose priorities became bullets), and the CAC and warehouse sections no longer end with their action.",
+   "'a clear Q1 timeline' lost 'clear' (B does the same).",
+   "Title subtitle 'Executive Summary and Key Findings' dropped, and 'Executive Summary' became 'Summary' (B does the same)."
+  ],
+  "base_content_changes": [
+   "Dropped the opening sentence 'Q3 brought solid top-line growth along with clear signs that the growth is getting more expensive'. The summary now opens with the figures, and the idea survives in 'So we sold more, but each sale cost more to win...' and 'The growth itself is real', though the 'solid' assessment is gone.",
+   "Revenue: dropped 'That is a meaningful increase'.",
+   "New product lines: dropped 'strategic step'. The claims that the lines broaden the range and give customers more reasons to buy are kept.",
+   "Replaced the evaluative finding headlines with neutral topic headings, losing 'healthy' and 'sharply' (A does the same).",
+   "'Separating the two will matter when we plan the Q4 assortment' became 'We need to separate the two before we plan', which is slightly firmer and now a precondition with a timing.",
+   "'growth will erode profitability rather than improve it' became 'the more we grow, the less profitable we become': the same point, put more absolutely.",
+   "Warehouse: 'especially with more products and more returns to handle' was rephrased, so the extra volume is no longer flagged as what makes the risk worse. 'until then' was added to the contingency plan, and 'clear' was dropped from 'clear Q1 timeline'.",
+   "Outlook: 'the quality of that growth needs work' became 'Now we need to make that growth pay', which narrows 'quality' to profitability (consistent with the rest of the document).",
+   "Title subtitle 'Executive Summary and Key Findings' dropped, and 'Executive Summary' became 'Summary' (A does the same)."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [
+   "Minor: heading case is mixed. The H1 'Q3 Report' is in title case, while the H2s ('Customer acquisition cost', 'New product lines', 'Warehouse move') are in sentence case."
+  ],
+  "natural_reason": "B reads like a finance lead walking the board through the quarter. It uses conversational connectors ('So', 'though', 'on top') and idiomatic phrasing ('never makes it to the bottom line', 'what customers are worth to us'), and each section carries its finding through to the action. A has the sharper lede and a clean priorities block, but moving the recommendations up leaves several sections thin or ending abruptly: product lines is one sentence, CAC ends on a tacked-on 'could also be behind it', and the outlook is a bare conditional. A's 'never reaches profit' is also slightly off. B's weak spots are the clunky 'contingency plan for Q4 volumes until then' and a closing line that sounds a little like a slogan.",
+  "overall_reason": "Both versions keep every figure exactly, and both get rid of the AI-style bold numbered 'Key Findings' headlines. B also keeps nearly all of the original's claims and recommendations where they were, and it reads like a person talking to the board, which is what the user asked for. A has the stronger lede and a priorities list a board would like, but it cuts the statements that balance the bad news: that growth is real, that the new lines broaden the range, and that the business is growing. That tilts the board message more negative than the original. A also restructures the document beyond a voice edit and leaves several sections thin. I would hand over B, after tidying 'until then' in the warehouse section.",
+  "suspicion_reason": "A has the shape of a structured model response. 'Our priorities for Q4:' is followed by three parallel bullets, each a bare imperative plus one supporting sentence. Under that come uniformly terse H2 sections, and A keeps the original's 'rather than improve it' contrast. B has its own tells: the two-beat closer 'The business is growing. Now we need to make that growth pay.', the emphatic 'The growth itself is real.' and 'the more we grow, the less profitable we become'. But its prose rhythm is more irregular and conversational, so a careful reader is less likely to suspect it overall. The call is close."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 4.5,
+  "base_natural": 5.5,
+  "skill_fidelity": 4.5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "The CAC section loses the recommendation to compare CAC with lifetime value by channel and shift budget. It is moved into the summary bullet and reads as if it applied to the cause.",
+   "The returns breakdown recommendation moves into the summary bullet.",
+   "The Q1 timeline and contingency recommendation is dropped from the Warehouse section and moved to the summary bullet.",
+   "'Strategic step' is dropped.",
+   "Outlook drops 'the business is growing, but the quality needs work'."
+  ],
+  "base_content_changes": [
+   "Original's 'quality of growth needs work' becomes 'Now we need to make that growth pay'; meaning is kept.",
+   "'Strategic step' is dropped from the new-lines section.",
+   "The 'meaningful increase' remark is removed.",
+   "'Returns rose sharply' and 'solid top-line growth' framing is softened, though the numbers are all kept."
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "'Make sure the warehouse move doesn't slip again' is rephrased from the original and is not a new fact.",
+   "'bring acquisition spend back in line with what customers are worth to us' is a minor rephrase."
+  ],
+  "skill_surface": [
+   "The summary bullet 'Bring acquisition spend...' has an awkward sentence ('Whatever is pushing CAC up, we need to compare it with customer lifetime value'), which is a grammatical and logical glitch.",
+   "The bullet list in the executive summary adds structure that is not in the original."
+  ],
+  "base_surface": [],
+  "natural_reason": "A keeps the original's argument and flow (summary, then sections with reasoning), and sounds like a person writing for a board. B's summary turns into a bullet list with mangled content, and the Returns and CAC sections come out thinner and more fragmentary.",
+  "overall_reason": "A keeps all the numbers and nearly all the content of the original and reads as fluent prose. B keeps the numbers too, but it moves recommendations into the summary and has an illogical bullet, and it thins out the CAC section. I would hand A to the user.",
+  "suspicion_reason": "B uses a bullet list in the summary and has very short, clipped sections, such as the two-sentence CAC section and the one-sentence product-lines section. Its bullet about CAC is awkward. A reads as more continuous prose. Both still carry some stock phrasing (\"we need to\", \"unit economics\", \"make that growth pay\"), but A is less formulaic."
+ }
+]

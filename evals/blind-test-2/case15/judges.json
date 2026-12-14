@@ -1,0 +1,63 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "tie",
+  "skill_natural": 6,
+  "base_natural": 6.5,
+  "skill_fidelity": 6,
+  "base_fidelity": 6.5,
+  "skill_content_changes": [
+   "Dropped the opening sentence 'This study has several limitations.' It only framed the section and carried no information.",
+   "Dropped the explicit claim that 'Lisbon is a distinctive setting'. Lisbon's distinctiveness is now only implied, through the relative clause about its hills, climate and tourists and the later contrast with 'flatter, colder or less visited' cities.",
+   "Split the Lisbon sentence in two and removed the 'so' that made Lisbon's features the reason the patterns may not generalise. The causal link now has to be inferred.",
+   "In the supply/demand sentence, 'so low usage... may say more about fleet distribution' became '..., and low usage...'. The fronted 'Because' clause still roughly covers it, but the explicit causal connective is weaker.",
+   "'which may make reported attitudes more positive' became 'so reported attitudes may be more positive'. The hedge is kept and the meaning is unchanged.",
+   "Dropped 'Finally'. 'surveying only users means the study cannot say' became 'Since we surveyed only users, the study cannot say', with the same meaning."
+  ],
+  "base_content_changes": [
+   "Dropped the opening sentence 'This study has several limitations.' It only framed the section and carried no information.",
+   "'Lisbon is a distinctive setting' became 'Lisbon is not a typical case'. This is close to a synonym, but it states Lisbon's atypicality a little more directly than 'distinctive' does.",
+   "The other rewordings keep the meaning: 'reported here' became 'we report', 'limits fine-grained subgroup comparisons' became 'limits how finely we can compare subgroups', and 'the study cannot say' became 'we cannot say'. Every hedge is preserved ('may', 'probably', 'should not be read as causal')."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "Both read as competent journal prose, and both cut the boilerplate opener. B is a little smoother. It keeps the 'so' that ties Lisbon's hills, climate and tourists to the point about generalisability, and it states the supply/demand limitation before explaining it. It also stays in one voice ('since we surveyed only users, we cannot say'). A's opening relative clause is neat, but the next sentence starts without a connective. A also packs the supply/demand point into one long 'Because..., ..., and...' sentence, and its closing sentence switches from 'we surveyed' to 'the study cannot say', so it reads slightly less smoothly.",
+  "overall_reason": "I would hand B to this user. It reads at least as naturally as A, keeps every limitation, figure and hedge, and keeps the original's logical links ('so', 'Finally'). Its only real shift in meaning is 'distinctive setting' to 'not a typical case', which is close to a synonym. A is also a good edit with nothing invented. However, it drops the explicit claim that Lisbon is distinctive and the 'so' linking Lisbon's features to the generalisability caveat, so reviewers have to infer both. The user asked for no change in what the text says, so that tips the choice to B.",
+  "suspicion_reason": "Neither version shows a clear machine tell. Both removed the generic 'This study has several limitations' opener and the 'not just demand:' construction. B keeps a list-closing 'Finally,' and moves through the limitations one tidy sentence at a time. A keeps a semicolon and has one long, stacked causal sentence. These small signals cancel out, and a careful reviewer would have no real reason to single out either one."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "skill",
+  "overall": "skill",
+  "fidelity": "tie",
+  "more_suspicious": "base",
+  "skill_natural": 6,
+  "base_natural": 5.5,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped the opening 'This study has several limitations.' sentence",
+   "'Lisbon is a distinctive setting' reduced to a relative clause; the claim that Lisbon is distinctive is now only implicit",
+   "'surveying only users means the study cannot say' kept as 'Since we surveyed only users, the study cannot say', equivalent"
+  ],
+  "base_content_changes": [
+   "Dropped the opening 'This study has several limitations.' sentence",
+   "'Lisbon is a distinctive setting' changed to 'Lisbon is not a typical case', a very small shift in meaning",
+   "'The trip records reflect supply, not just demand' changed to 'as well as demand', equivalent"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads as the more fluent, reviewer-appropriate prose. It splits the Lisbon sentence cleanly and uses the \"Because... the trip records reflect...\" causal structure. It also handles the survey with a clear sentence break and a semicolon. A is fine but stacks several \"and\"/\"also\" run-ons, and \"Lisbon is not a typical case\" reads slightly odd and blunt.",
+  "overall_reason": "Both versions keep all the facts and hedges, and neither adds anything. B has smoother syntax and fewer stock AI-style moves, such as the closing \"Finally,\" so it is the better version to hand over. Its one small cost is that the point about Lisbon being a distinctive case is only implied, not stated.",
+  "suspicion_reason": "A keeps the \"Finally,\" closer and uses the \"X, but not Y\" contrast framing, which are typical LLM-style structures. Its very short declarative \"The trip records reflect supply as well as demand.\" followed by an explanation is also a slightly stock pattern. B removes the \"Finally\" and folds the idea into a causal clause, so it reads a little less formulaic. Both are clean overall."
+ }
+]

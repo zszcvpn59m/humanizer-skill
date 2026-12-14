@@ -1,0 +1,90 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "skill",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "base",
+  "skill_natural": 6,
+  "base_natural": 5.5,
+  "skill_fidelity": 5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "The opening judgment \"Q3 brought solid top-line growth along with clear signs that the growth is getting more expensive\" is gone. The summary now leads with the \"we sold more, but...\" line, moved up from paragraph 2 with \"Put simply\" removed. The \"solid\" growth judgment is lost.",
+   "\"Revenue growth is real\" is deleted, so the summary's caveat about margins and unit economics loses its positive counterweight.",
+   "\"That is a meaningful increase\" is deleted from the revenue finding.",
+   "The whole sentence calling the two launches \"a strategic step that broadens what we offer and creates new reasons for customers to buy\" is deleted. The New product lines section now covers only tracking, and the rationale for the launches is gone.",
+   "The Outlook's \"The business is growing, but the quality of that growth needs work\" is deleted, leaving only the conditional sentence.",
+   "The claim-style headings (\"Revenue growth remained healthy\", \"Returns rose sharply\", \"Customer acquisition became more expensive\", \"Product range expanded\", \"The warehouse move is delayed to Q1\") and the 1-5 numbering are replaced by topic labels, so the \"healthy\" and \"sharply\" judgments are lost.",
+   "\"a clear Q1 timeline\" becomes \"a Q1 timeline\".",
+   "Net effect: the report is noticeably more downbeat than the original's balanced framing. All figures (12%, CHF 1.84 million, two lines, 8% to 11%, three percentage points, about 37%, 23%, nearly twice as fast, Q1/Q3/Q4) are intact, and the hedges (\"probably\", \"may\", \"too early to say\") are kept."
+  ],
+  "base_content_changes": [
+   "The opening judgment \"solid top-line growth along with clear signs that the growth is getting more expensive\" is dropped and the summary starts with the figures. The cost point survives in \"So we sold more, but each sale cost more to win...\".",
+   "\"That is a meaningful increase\" is dropped from the revenue finding.",
+   "The \"strategic step\" framing of the launches is dropped. The rest of that sentence (broadens the range, more reasons to buy) is kept.",
+   "The claim-style headings and the 1-5 numbering are replaced by topic headings, so the \"healthy\" and \"sharply\" judgments are lost. The \"Key Findings\" grouping is removed.",
+   "\"a clear Q1 timeline\" becomes \"a Q1 timeline\".",
+   "\"pushed to Q1\" becomes \"slipped to Q1\", which suggests an unplanned delay rather than a decision. The original's own \"slipping again\" supports this reading.",
+   "\"Separating the two will matter when we plan\" becomes \"We need to separate the two before we plan\", which is slightly firmer.",
+   "\"the quality of that growth needs work\" becomes \"Now we need to make that growth pay\", which narrows \"quality\" to profitability.",
+   "In the warehouse finding, \"especially with more products and more returns to handle\" is folded into the previous sentence, which weakens the \"especially\" emphasis.",
+   "Minor rephrasings: \"growth will erode profitability rather than improve it\" becomes \"the more we grow, the less profitable we become\" (slightly more absolute), and \"translate much more directly into profit\" becomes \"much more of the revenue we added in Q3 will turn into profit\".",
+   "All figures are intact, and the hedges (\"probably\", \"could\", \"too early to say\") are kept."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [
+   "Minor: \"a Q1 timeline with fixed milestones, and a contingency plan for the Q4 volumes\" has a stray comma before \"and\" and an unneeded \"the\"."
+  ],
+  "base_surface": [],
+  "natural_reason": "A reads like a tight board memo. It opens with the bottom line (\"We sold more in Q3, but each sale cost more to win...\"), keeps a measured register that suits a board, and gives a demanding editor almost nothing to mark beyond a stray comma in the warehouse recommendation. B has a warmer founder voice and more varied rhythm, but it also has loose spots (\"With the move now in Q1\", an unclear \"It also pushes back\", \"Q4 volumes until then\"), contractions that are a bit casual for a board, and a pat closing line, so A edges it, narrowly.",
+  "overall_reason": "Both versions keep every figure and every hedge, and both read as written by a person. A is slightly cleaner line by line, but it got there by deleting management's balancing judgments: \"Revenue growth is real\", the point that the new lines broaden the range and give customers reasons to buy, and \"The business is growing\". That leaves the board with a more one-sided, downbeat message than the user wrote. B keeps the original's balance in a natural voice. Its flaws (a pat closing line, \"until then\", \"With the move now in Q1\") are quick line edits, while content A silently dropped is something the user might not notice before it reaches the board.",
+  "suspicion_reason": "B keeps the original's upbeat evaluative beats, only restyled: \"The growth itself is real.\", \"give customers more reasons to buy from us\", the aphorism \"the more we grow, the less profitable we become\" and the two-beat closer \"The business is growing. Now we need to make that growth pay.\" A careful reader flags tidy lines like these. A cut all of them and ends on a plain conditional sentence. Its only risk is that every section has the same formal evenness, which is a weaker signal. It is a close call, because B's contractions and varied sentence length do work against suspicion."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "skill",
+  "overall": "skill",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5.5,
+  "base_natural": 5.5,
+  "skill_fidelity": 6,
+  "base_fidelity": 5.5,
+  "skill_content_changes": [
+   "Dropped the 'solid top-line growth along with clear signs' framing",
+   "Dropped 'strategic step' for the new lines and the sentence 'broadens what we offer'",
+   "Dropped 'The business is growing, but the quality of that growth needs work' from the Outlook",
+   "Moved the 'sold more, cost more' conclusion to the start of the summary",
+   "'may be behind the increase' keeps the hedge",
+   "Warehouse move 'postponed' instead of 'pushed', same meaning",
+   "'the Q3 revenue gains will turn into profit much more directly' keeps the original's comparative sense"
+  ],
+  "base_content_changes": [
+   "Dropped 'Q3 brought solid top-line growth along with clear signs that the growth is getting more expensive' framing",
+   "Dropped 'Returns rose sharply' emphasis",
+   "Dropped 'strategic step' for the new lines",
+   "'The warehouse move planned for the quarter has slipped to Q1' is slightly stronger than 'pushed'",
+   "Outlook: 'much more of the revenue ... will turn into profit' is firmer than the original's translate 'much more directly'",
+   "'but the quality of that growth needs work' replaced by 'Now we need to make that growth pay'",
+   "Adds 'Whatever the cause' retained; 'The increase could come from' fine; 'probably helped' hedge kept"
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "'we have to get through the Q4 peak season' is the original's idea, not new",
+   "'it's too early... and marketing budget' kept from the original",
+   "'The two new lines broaden the range and give customers more reasons to buy from us' restates the original, not new"
+  ],
+  "skill_surface": [],
+  "base_surface": [
+   "Contractions such as that's and doesn't are slightly informal for a board report, but they are not errors",
+   "Heading 'Customer acquisition cost' is fine; no markdown errors"
+  ],
+  "natural_reason": "B keeps a clean board-report structure and trims the original's padding and AI-sounding bolded headings. It also puts the hardest message (we sold more, but each sale cost more) in the first sentence. A flattens the Summary into a short run of sentences and adds \"So\", \"That's\" and \"Now we need to make that growth pay\". Those work as a voice, but the contractions are a little informal for a board paper. A's \"The growth itself is real\" and \"make that growth pay\" also read as slogans.",
+  "overall_reason": "All figures (12%, CHF 1.84 million, 8% to 11%, 23%, 37%, three percentage points, Q1, Q4) are intact in both. B is the more faithful and board-appropriate text and has no contractions. Its restructure is clean, though it stays close to the original's cadence. A sounds more like a person but adds a few slogan lines and shifts one or two nuances, such as dropping 'strategic step' and the 'quality of growth' line. For a board reader I would hand over B, and I would add some of A's rhythm if the user wants it less AI-like.",
+  "suspicion_reason": "B stays very close to the original's sentence structure. It keeps the \"Executive summary\" and \"Findings\" scaffolding and the evenly paced, balanced sentences, and the sections are uniform in shape. A has more varied rhythm, contractions and short punchy sentences, so it shows more human-like variation. A still has some polished slogan lines."
+ }
+]

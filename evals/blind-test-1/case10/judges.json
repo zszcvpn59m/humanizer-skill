@@ -1,0 +1,64 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 4,
+  "base_natural": 6,
+  "skill_fidelity": 4,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "The opening claim is softened. 'eindrücklich' and 'einen entscheidenden Beitrag … leistet' are removed, and B only says the system 'die Disposition entlastet', with no sense of how much.",
+   "'nicht nur die Effizienz, sondern auch' is cut down to 'auch'. The explicit point about efficiency is lost, while the staff-satisfaction claim stays.",
+   "One sentence is deleted: 'Dieses Zitat unterstreicht, dass das System zwar die Routine übernimmt, die Ausnahmen jedoch weiterhin menschliche Erfahrung erfordern.' The report's own conclusion from the quote is gone, and the quote only implies it.",
+   "One sentence is deleted: 'Zusammenfassend lässt sich sagen, dass die Pilotphase die Erwartungen klar übertroffen hat und eine solide Grundlage für den weiteren Ausbau bildet.' The section's overall verdict (expectations exceeded, a basis for the rollout) is lost completely."
+  ],
+  "base_content_changes": [
+   "The opening claim is softened and narrowed. 'hat eindrücklich gezeigt, dass das neue Buchungssystem einen entscheidenden Beitrag zur Entlastung der Disposition leistet' became 'In der Pilotphase hat das neue Buchungssystem die Disposition deutlich entlastet'. 'eindrücklich' and 'entscheidend' are reduced to 'deutlich', and a general present-tense claim now covers only the pilot period. The core meaning is kept.",
+   "One sentence is deleted: 'Es ist wichtig zu beachten, dass diese Werte nicht nur die Effizienz, sondern auch die Zufriedenheit der Mitarbeitenden widerspiegeln.' The claim about efficiency and staff satisfaction is gone.",
+   "The gloss after the quote keeps its substance. 'menschliche Erfahrung' is narrowed to 'die Erfahrung der Mitarbeitenden', which fits the quote's 'bei uns', so the meaning does not really change.",
+   "A hedge is weakened. 'möglicherweise' is dropped from the survey finding ('dass ältere Fahrgäste weiterhin lieber telefonisch buchen'), although 'deutet darauf hin' still hedges it.",
+   "An intensifier is dropped from the conclusion. 'die Erwartungen klar übertroffen' became 'die Erwartungen übertroffen', which makes the verdict slightly softer."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like the work of a competent report writer. It opens with a concrete topic sentence ('In der Pilotphase hat das neue Buchungssystem die Disposition deutlich entlastet'), puts the Regierungsrat clause in the active voice, uses idiomatic Swiss phrasing ('für die Ausnahmen braucht es weiterhin …', 'lieber telefonisch buchen') and gives a short takeaway after the quote. Its weak spot is the stock closer 'Insgesamt … ist eine solide Grundlage für den weiteren Ausbau': it never says which expectations were exceeded and sits awkwardly right after the caveat about older passengers. B is largely the original with sentences removed. It keeps the stiff nominal phrasing and the stacked hedge 'deutet darauf hin … möglicherweise'. It also leaves 'Diese Werte spiegeln auch die Zufriedenheit der Mitarbeitenden wider' as a bald, unsupported leap from dispatch times, and its 'auch' no longer refers to anything.",
+  "overall_reason": "I would give this user A. It reads better for a cantonal transport office and is also the more faithful version. It keeps the takeaway from the quote and the section's overall verdict, and both matter to a reader weighing the pending CHF 1,2 Mio. funding decision. B deletes both and keeps the weakest claim, staff satisfaction, in its most exposed form. Both versions leave the table, the YAML block, the in-text citation and footnote [1] unchanged, and both use ss and «…» correctly. The user should be told what A costs: it silently drops the staff-satisfaction sentence, the 'möglicherweise' hedge and 'klar'. If the original's caution on the survey finding matters to them, they should restore that hedge.",
+  "suspicion_reason": "B's remaining sentences keep the generated rhythm of the original: 'Die Pilotphase hat gezeigt, dass …', 'was einem Anteil von … entspricht' and the stacked hedge 'deutet darauf hin … möglicherweise'. Worst of all is the claim that dispatch-time figures 'spiegeln auch die Zufriedenheit der Mitarbeitenden wider', with no data behind it. A careful reader would notice that kind of unsupported link. A still has two familiar patterns, the gloss after the quote and the 'Insgesamt … solide Grundlage' wrap-up. Both are worded plainly, though, and read like ordinary report prose. B is moderately more suspicious, not by a wide margin."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "base",
+  "skill_natural": 4.5,
+  "base_natural": 5.5,
+  "skill_fidelity": 4.5,
+  "base_fidelity": 5.5,
+  "skill_content_changes": [
+   "Dropped the claim that the pilot exceeded expectations and is a solid basis for expansion.",
+   "Dropped the interpretive sentence about routine versus human experience after the quote.",
+   "Reduced \"nicht nur die Effizienz, sondern auch die Zufriedenheit\" to \"auch die Zufriedenheit\", which is an unsupported claim with no anchor.",
+   "\"entscheidenden Beitrag zur Entlastung\" became \"entlastet\"; fine."
+  ],
+  "base_content_changes": [
+   "Removed the hedge \"möglicherweise\" and rephrased to \"weiterhin lieber telefonisch buchen\", which is slightly stronger than the original, although \"deutet darauf hin\" is kept.",
+   "Dropped the claim about employee satisfaction.",
+   "Replaced \"eindrücklich ... entscheidenden Beitrag\" with \"deutlich entlastet\"; \"klar übertroffen\" became \"übertroffen\"."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads as a coherent report section. Its sentences connect, and it keeps the interpretation of the quote and the closing assessment that a project report normally contains. A's sentence \"Diese Werte spiegeln auch die Zufriedenheit der Mitarbeitenden wider\" is left dangling. The \"Effizienz\" it referred to was cut, so the \"auch\" now has nothing to relate to. A also ends abruptly on the survey hedge.",
+  "overall_reason": "Both versions leave the table, code, citation and reference untouched, and neither invents anything. B keeps the content of the original (quote interpretation, conclusion) in more natural wording. Its only slip is a slightly weakened hedge. A removes the conclusion and leaves a dangling satisfaction sentence, which a cantonal reader would notice as an unsupported claim.",
+  "suspicion_reason": "B keeps the stock closing sentence \"Insgesamt hat die Pilotphase die Erwartungen übertroffen und ist eine solide Grundlage für den weiteren Ausbau\". It also keeps the \"also\" gloss on the quote. Both are typical machine-written wrap-ups. A's one oddity is the orphaned \"auch\" sentence, and otherwise it is leaner."
+ }
+]

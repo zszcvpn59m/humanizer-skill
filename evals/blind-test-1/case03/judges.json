@@ -1,0 +1,63 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 4,
+  "base_natural": 5,
+  "skill_fidelity": 5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped the examples of productive language use: \"auf produktive Sprachverwendung, etwa im freien Sprechen oder Schreiben,\" became just \"auf produktive Sprachverwendung\", so the limitation is less specific.",
+   "Dropped \"gezielt\" from \"Lehrkräfte könnten solche Werkzeuge gezielt … einsetzen\", losing a small nuance (targeted use).",
+   "Took the hedge \"trotz Randomisierung (sofern vorgenommen)\" out of the text and replaced it with the author query \"[Autor: Wurden die Teilnehmenden zufällig zugeteilt?]\". Until the author answers, the sentence assumes randomization took place. This is a defensible flag, but the hedge is no longer in the text."
+  ],
+  "base_content_changes": [
+   "Changed what the relative clause refers to. The original says the research (\"Forschung …, die … vielfach repliziert wurde\") has been replicated since Ebbinghaus; B says the spacing effect (\"Spacing-Effekt, der … repliziert wurde\") has. This is a small change in literal meaning, though it matches the obvious intent.",
+   "\"unmittelbar vor dem drohenden Vergessen\" became \"unmittelbar vor dem Vergessen\". Without \"drohenden\" it is slightly less clear that the retrieval is meant to prevent the forgetting.",
+   "\"Ein möglicher Wirkmechanismus\" became \"Ein weiterer möglicher Wirkmechanismus\". This makes explicit that it is a second mechanism alongside the relief explanation. It fits the original's \"dieser Mechanismus\", so the change is negligible."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B rewrites the draft into varied, idiomatic academic German. It uses verbs where the draft used nouns (\"in dem ein Algorithmus festlegt, wann wiederholt wird\"), writes \"die eigene Studie\" instead of \"unsere\" in a single-author thesis, connects the limitations with transitions and ends on a short, clear sentence. A leaves the first three paragraphs, the implications and the outlook almost word for word. It only removes the \"Mehrere Einschränkungen … Erstens … Viertens\" scaffold, which leaves the limitations as a string of disconnected statements. B's weak spots are the retained \"(sofern vorgenommen)\", which nobody who ran the study would write, and the slightly clunky \"den Wortschatz gezielt … festigen lassen\".",
+  "overall_reason": "B does what the user asked. It actually rewrites the draft so it reads like a person wrote it, and it keeps every statement, figure, citation and example. A changes only a few words, leaves most paragraphs as they were in the AI draft, and drops the \"freies Sprechen oder Schreiben\" examples. A's one real advantage is that it turns the odd \"(sofern vorgenommen)\" into a question for the author. The user should still settle or delete that parenthesis in B before submitting, but that is a one-line fix. A would need another full revision to meet the request.",
+  "suspicion_reason": "A is essentially the draft unchanged. The template opening (\"untersuchte, ob … Die Ergebnisse zeigen, dass … Dieser Befund stützt die Annahme\"), \"steht im Einklang mit\", \"Unsere Studie erweitert diese Evidenz um einen Anwendungskontext\", the colon followed by an explanation, \"eine sinnvolle Ergänzung … darstellen können, insbesondere\" and the closing \"auch wenn Fragen … weiterer Klärung bedürfen\" all remain, so the text reads as uniformly generated. B's prose is more varied and human. However, B keeps \"(sofern vorgenommen)\", where the author seems not to know whether their own study was randomized. That is the strongest single tell in either text, and an examiner would notice it. A turned it into a question for the author."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 3.5,
+  "base_natural": 5.5,
+  "skill_fidelity": 5.5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Das Beispiel \"etwa im freien Sprechen oder Schreiben\" ist weggefallen",
+   "\"gezielt\" bei der Festigung des Wortschatzes ist weggefallen",
+   "\"Mehrere Einschränkungen sind zu beachten\" und die Aufzählung sind entfernt, alle Punkte bleiben",
+   "\"Insgesamt\" im Schlusssatz entfällt"
+  ],
+  "base_content_changes": [
+   "\"Ein weiterer möglicher Wirkmechanismus\" statt \"Ein möglicher\": leicht verschobene Rahmung, inhaltlich vertretbar",
+   "\"Die Ergebnisse zeigen, dass\" entfällt, die Aussage bleibt",
+   "Schlusssatz \"muss weitere Forschung klären\" ist etwas bestimmter als \"bedürfen weiterer Klärung\"",
+   "Die Einschränkungsaufzählung (Erstens bis Viertens) ist aufgelöst, alle vier Punkte sind erhalten",
+   "\"gezielt\" bei der Festigung des Wortschatzes ist an \"gezielt ... festigen lassen\" angepasst, Sinn gleich"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A ist tatsächlich umformuliert: kürzere, direktere Sätze (\"Diese Studie ging der Frage nach\", \"schnitt um 18 % besser ab\", \"Die eigene Studie\"), mit Kausalverknüpfungen (\"denn\", \"Hinzu kommt\") und ohne Aufzählungsgerüst. B bleibt fast wörtlich beim Original und behält den nominalen Stil (\"Die vorliegende Studie untersuchte\", \"Dieser Befund stützt\", \"Ebenso wäre zu untersuchen\"). Das Klammerwort \"(sofern vorgenommen)\" in A wirkt in einer Arbeit etwas unfertig, fällt aber kaum ins Gewicht.",
+  "overall_reason": "Die Nutzerin oder der Nutzer will, dass der Text nicht nach KI klingt, ohne die Aussagen zu ändern. A leistet das deutlich besser, weil der Satzbau wirklich verändert ist, und verliert inhaltlich nichts. B ist treu, aber kaum überarbeitet und lässt das Beispiel zur produktiven Sprachverwendung fallen. Dass B die Randomisierungsklammer als Notiz an den Autor formuliert, ist ein kleiner Vorteil, der den Unterschied bei der Natürlichkeit nicht aufwiegt.",
+  "suspicion_reason": "B ist nahezu identisch mit der Vorlage und behält deren glatte, symmetrische Formulierungen und Stilmittel (Doppelpunkt-Begründung, \"Ebenso\", \"Insbesondere\", durchgehend nominale Konstruktionen). Ein aufmerksamer Leser sieht kaum einen Unterschied zum KI-Entwurf. A löst diese Muster stärker auf."
+ }
+]

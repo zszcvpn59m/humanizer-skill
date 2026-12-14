@@ -1,0 +1,74 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Formal apology \"bitten Sie für die Verzögerung um Entschuldigung\" replaced by \"und das tut uns leid\": the apology no longer names the delay, and grammatically \"das\" points back to the customer having counted on the date",
+   "Explicit request \"Bitte geben Sie uns kurz Bescheid, ob Ihnen dieser Termin passt\" reduced to the question \"Passt Ihnen das?\"; the request to confirm is only implied",
+   "Offer framing \"Als neuen Montagetermin können wir Ihnen ... anbieten\" turned into the flat statement \"Wir können die Fenster ... einbauen\"",
+   "Closing courtesy \"Vielen Dank für Ihr Verständnis\" dropped",
+   "\"gerne\" dropped from \"finden wir gerne gemeinsam\" (\"gemeinsam\" kept as \"zusammen\")",
+   "Minor redundancies dropped (\"telefonisch\", \"bestellten\"); cause and effect reordered (date first, then glass, then delay) with no change in meaning",
+   "Subject reworded; order number and new-date topic kept"
+  ],
+  "base_content_changes": [
+   "Salutation changed from \"Sehr geehrte/r Frau/Herr\" to \"Guten Tag Frau/Herr\": a less formal register the user did not ask for",
+   "\"vereinbarten\" (agreed) dropped before the original date; \"nicht einhalten\" became \"verschieben\" (same meaning)",
+   "Formal apology \"bitten Sie für die Verzögerung um Entschuldigung\" softened to \"Das tut uns leid\"; the \"Wir wissen, dass ...\" acknowledgement folded into \"zumal Sie fest mit dem Termin gerechnet haben\" (meaning kept)",
+   "\"können wir Ihnen ... anbieten\" became the Konjunktiv \"Wir könnten ... einbauen\", which is slightly more tentative",
+   "\"gerne gemeinsam\" dropped: \"Falls nicht, finden wir einen anderen Termin\" no longer promises to find the alternative together with the customer",
+   "Closing courtesy \"Vielen Dank für Ihr Verständnis\" dropped",
+   "Minor redundancies dropped (\"telefonisch\", \"bestellten\")",
+   "Subject reworded to \"Ihr Montagetermin verschiebt sich\"; order number kept"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads like a well-written office email. Its register stays consistent from \"Guten Tag\" to \"Mit freundlichen Grüßen\", \"Das tut uns leid, zumal Sie fest mit dem Termin gerechnet haben\" is idiomatic, \"stattdessen\" makes a smooth bridge to the new date, and \"Geben Sie uns bitte kurz Bescheid\" is a clear, polite request. A is mostly fine but has two rough spots. \"Wir wissen, dass Sie fest mit dem Termin gerechnet haben, und das tut uns leid\" is clumsy, because \"das\" seems to regret that the customer counted on the date. A also drops a curt \"Passt Ihnen das?\" into a letter that opens with \"Sehr geehrte/r\", which mixes registers.",
+  "overall_reason": "Both versions keep every fact: the two-week delay, the supplier reordering the glass, the placeholders for the original and new dates and times, the contact details and the full signature block. Neither invents anything or fills a placeholder, and both drop the same courtesy lines and soften the formal apology. Their other small changes cancel out. A keeps the formal salutation and \"zusammen\" but blurs the apology and the request to confirm. B keeps a clear request to confirm and apologises for the delay itself, but switches to \"Guten Tag\" and drops \"gemeinsam\". The difference is therefore naturalness, which is what the user asked for. B reads like a competent person at a window maker wrote it and has no awkward sentence. A has the clumsy \"und das tut uns leid\" and the register clash of \"Passt Ihnen das?\" after \"Sehr geehrte/r\". I would hand over B and point out that \"Sehr geehrte/r\" and \"gemeinsam\" are easy to put back if the user wants them.",
+  "suspicion_reason": "A keeps the stock empathy formula \"Wir wissen, dass Sie fest mit dem Termin gerechnet haben\" and adds \"und das tut uns leid\", which reads like a customer-service template translated from English (\"we know you were counting on this, and we're sorry\"). The bright \"Passt Ihnen das? Wenn nicht, ...\" on top of it feels like deliberate casualising. B makes the same point with \"zumal\", which sounds native, and otherwise uses ordinary business German. Neither text has strong tells, so the margin is small."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 5.5,
+  "skill_fidelity": 6,
+  "base_fidelity": 5.5,
+  "skill_content_changes": [
+   "Closing thanks for understanding ('Vielen Dank für Ihr Verständnis') dropped.",
+   "'Termin am [Datum] nicht halten' keeps original meaning (not able to keep it).",
+   "Apology reworded but kept, with 'gemeinsam' preserved.",
+   "'Wir können ... einbauen' keeps the offer as firm."
+  ],
+  "base_content_changes": [
+   "Apology weakened and relocated: 'Das tut uns leid, zumal Sie fest mit dem Termin gerechnet haben' replaces the separate formal apology; fine.",
+   "Original 'können wir den Termin nicht einhalten' is recast as 'müssen wir den Termin verschieben', which implies the appointment is moved rather than just missed; the new date is still offered later, so small shift.",
+   "'Wir könnten die Fenster ... einbauen' uses Konjunktiv, slightly more tentative than 'können anbieten'.",
+   "Closing thanks for understanding dropped.",
+   "'Falls nicht, finden wir einen anderen Termin' drops 'gemeinsam'."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [
+   "Salutation 'Sehr geehrte/r Frau/Herr' is awkward (inherited from original), but it is a placeholder construct."
+  ],
+  "base_surface": [],
+  "natural_reason": "A opens with 'Guten Tag', gives a compact subject line and folds the apology into the first paragraph in one natural clause, so it reads like a tradesperson writing to a customer. B's 'Sehr geehrte/r Frau/Herr' and 'Wir wissen, dass Sie fest mit dem Termin gerechnet haben, und das tut uns leid' still sound like template courtesy, although 'Passt Ihnen das?' is a nice direct touch.",
+  "overall_reason": "A has a more natural, regionally fitting greeting ('Guten Tag') and flows better, with a clear subject line and a less formulaic apology. B is somewhat more faithful (firm offer, 'gemeinsam' kept) and its direct question 'Passt Ihnen das?' is good, but it keeps the clunky 'Sehr geehrte/r' and the stock empathy sentence. A's Konjunktiv offer and the lost 'gemeinsam' are minor losses, so A edges ahead on naturalness while B edges ahead on fidelity.",
+  "suspicion_reason": "B keeps the stiff 'Sehr geehrte/r Frau/Herr' and the symmetrical 'Wir wissen, dass Sie fest mit dem Termin gerechnet haben, und das tut uns leid', which is a stock empathy line. A's 'Guten Tag' and the smoother apology read a little more like a person, though A's 'Ihr Montagetermin verschiebt sich' subject line is also fairly standard. The difference is small."
+ }
+]

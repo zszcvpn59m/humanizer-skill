@@ -1,0 +1,81 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 4,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 4,
+  "skill_content_changes": [
+   "Headline 'Neu bei uns: das Startup-Paket zum Fixpreis' turned into the sentence 'Neu bieten wir ein Startup-Paket zum Fixpreis an.' (definite article becomes indefinite; no change in substance)",
+   "'Das Produkt soll fertig werden, die ersten Kunden wollen betreut sein' generalised to 'mit dem Produkt und den ersten Kunden genug zu tun'; the growing team and its 'vielleicht' hedge are kept",
+   "'Darum gibt es bei uns ab sofort ein Paket für junge Unternehmen:' recast as 'Für junge Unternehmen übernehmen wir deshalb ab sofort:' (no change in substance; the list items gain articles to fit the new sentence)",
+   "Dropped 'Gerade in der Aufbauphase, wenn jeder Franken zählt, ist das viel wert.'",
+   "'in Winterthur zu Hause' became 'Wir sitzen in Winterthur'",
+   "'Und die kommen beim Gründen bestimmt.' moved to the start of the paragraph as 'Bei einer Gründung tauchen bestimmt Fragen auf.' (reordered; meaning kept)",
+   "'rufen Sie uns an' became 'rufen Sie an' (trivial)"
+  ],
+  "base_content_changes": [
+   "Headline 'Neu bei uns: das Startup-Paket zum Fixpreis' turned into the sentence 'Neu bieten wir ein Startup-Paket zum Fixpreis an.' (definite article becomes indefinite; no change in substance)",
+   "Dropped 'vielleicht wächst schon das Team' (the growing-team point)",
+   "'Wer ein Startup aufbaut, hat genug anderes zu tun. Das Produkt soll fertig werden, die ersten Kunden wollen betreut sein' shortened to 'Wer gründet, denkt zuerst ans Produkt und an die ersten Kunden' (being busy reframed as setting priorities)",
+   "'Belege und Abrechnungen bleiben da schnell liegen' became 'Die Buchhaltung rutscht da schnell nach hinten'; 'Abrechnungen' is gone from the problem statement",
+   "Lead-in 'Darum gibt es bei uns ab sofort ein Paket für junge Unternehmen:' replaced by 'Das nehmen wir Ihnen ab:'. 'ab sofort' and the explicit target group 'junge Unternehmen' are dropped, though 'Neu' and 'Startup-Paket' partly cover them",
+   "Dropped 'Überraschungen auf der Rechnung gibt es keine.' It is now only implied by the fixed amount",
+   "Dropped 'Gerade in der Aufbauphase, wenn jeder Franken zählt, ist das viel wert.'",
+   "'So wissen Sie von Anfang an, was die Administration kostet' reframed as 'einen festen Betrag, den Sie von Anfang an einplanen können' (cost transparency becomes budgeting; equivalent)",
+   "Dropped 'Und die kommen beim Gründen bestimmt.' The assurance that questions will come is gone; only 'bei Fragen' remains",
+   "'in Winterthur zu Hause' became 'Wir sitzen in Winterthur', losing the nuance of being rooted locally",
+   "'Schreiben Sie uns eine Nachricht' shortened to 'schreiben Sie uns'; 'was das Paket genau umfasst' became the colloquial 'was im Paket genau drin ist'"
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "Added the image 'und irgendwann liegt ein Stapel Belege auf dem Tisch', which is not in the original. It elaborates 'Belege ... bleiben liegen' and is plausible and harmless, but it is an added detail."
+  ],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A sounds like someone who talks to founders every day. It states the problem in two plain sentences with one concrete picture, moves to the list with \"Das nehmen wir Ihnen ab:\" and puts location and call to action together instead of giving each point its own paragraph. B is clean and correct but keeps the original's structure: seven paragraphs of the same size with one idea each, explanatory connectors (\"deshalb\", \"also\", \"dann\"), the stiff \"Für junge Unternehmen übernehmen wir deshalb ab sofort:\" and the redundant \"Das alles gibt es zum Fixpreis.\" right after a first line that already says Fixpreis. A's \"was im Paket genau drin ist\" is a little colloquial for a Treuhand firm, but that flaw is smaller than B's template rhythm.",
+  "overall_reason": "I would hand A to this user. The complaint was that the post sounds like AI, and A fixes that while keeping every hard fact: bookkeeping, payroll for founder and staff, VAT with the ESTV, the fixed price, Winterthur, personal contact, the write-or-call prompt and the hashtags. What A drops (the growing team, 'keine Überraschungen', 'Fragen kommen bestimmt') is soft persuasion, much of it the padding that made the original sound generated. Its line about a fixed amount you can budget for still covers the no-surprises point. B is the more faithful text, but it reads as a light line edit of the original's AI structure, so the user would probably come back with the same complaint. If the user misses one of A's dropped points, adding it back takes one line.",
+  "suspicion_reason": "B is essentially a sentence-by-sentence paraphrase of the original. It keeps the same order: problem, offer, list, benefit, reassurance, call to action. Each short paragraph carries one idea. It has a sentence that explains the benefit (\"Sie wissen also von Anfang an, was die Administration kostet, und die Rechnung bringt keine Überraschungen\") and a generic line on its own (\"Bei einer Gründung tauchen bestimmt Fragen auf.\"). That is the pattern that made the original read as machine-written. A breaks the pattern: it is shorter, its paragraphs vary in length and it uses spoken turns of phrase (\"rutscht da schnell nach hinten\", \"Das nehmen wir Ihnen ab\"). Its \"Stapel Belege auf dem Tisch\" is a familiar image, but one a person would plausibly use."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "Heading changed to a plain intro sentence, so it now repeats Fixpreis later",
+   "Dropped 'wenn jeder Franken zählt, ist das viel wert' (the value argument)",
+   "'Ab sofort' retained",
+   "'Und die kommen beim Gründen bestimmt' becomes 'Bei einer Gründung tauchen bestimmt Fragen auf', which is close",
+   "'Überraschungen gibt es keine' kept as 'bringt keine Überraschungen'"
+  ],
+  "base_content_changes": [
+   "Heading changed to a plain intro sentence",
+   "Dropped 'ab sofort' and 'für junge Unternehmen'",
+   "Dropped 'keine Überraschungen auf der Rechnung' and 'wenn jeder Franken zählt'",
+   "'Fixpreis' kept only in the intro and rephrased as 'fester Betrag'",
+   "Dropped 'vielleicht wächst schon das Team'",
+   "Dropped 'bestimmt Fragen auftauchen', so the link to Gründen is lost"
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "'Stapel Belege auf dem Tisch' is a new image, though it is a light embellishment of 'Belege bleiben liegen'"
+  ],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads like a short post a Treuhänder would write: \"Wer gründet, denkt zuerst ans Produkt\", the pile of Belege on the table, and a plain closing. A has stiffer phrases such as \"mit dem Produkt und den ersten Kunden genug zu tun\", \"bringt keine Überraschungen\" and \"Wir sitzen in Winterthur und sind persönlich für Sie erreichbar\". It also adds a redundant \"Das alles gibt es zum Fixpreis\" after the opening line already says Fixpreis.",
+  "overall_reason": "B is the more natural and less AI-sounding post, with a clean flow and a human close. It loses a few details: the growing team, \"keine Überraschungen\" and the \"jeder Franken\" point. A keeps more of the content but retains stiffer phrasing and some redundancy. For a user who asked for \"natürlicher\", B is the one to hand over.",
+  "suspicion_reason": "A has the typical filler transitions \"Das alles\", \"also\" and \"deshalb\". The \"Sie wissen also ... und die Rechnung bringt keine Überraschungen\" sentence is a tidy two-part wrap-up, and the structure is evenly paced. B is more varied and concrete. Its \"Stapel Belege auf dem Tisch\" image is a little polished, but it is not suspicious."
+ }
+]

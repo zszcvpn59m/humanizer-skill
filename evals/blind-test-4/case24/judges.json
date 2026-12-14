@@ -1,0 +1,52 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "skill",
+  "overall": "skill",
+  "fidelity": "base",
+  "more_suspicious": "base",
+  "skill_natural": 6,
+  "base_natural": 5,
+  "skill_fidelity": 6,
+  "base_fidelity": 7,
+  "skill_content_changes": [
+   "'We tested whether a 10-minute daily reading game could help' became '...could improve fluency'. This states an aim the original already implied through its first sentence and its measured outcome, so it is a slight narrowing of the vague 'help' rather than a real change.",
+   "'Given how small the effect was, however, the game is better treated as one part of fluency teaching than as a solution on its own' became 'Given the small effect, however, the game is better used alongside other fluency teaching than on its own'. The recommendation and the hedge ('better ... than') are as strong as before. The framing moves from how to regard the game to how to use it, and the word 'solution' is dropped.",
+   "In the further-research sentence, 'whether the gains last after children stop playing, whether they carry over to reading comprehension' became 'whether the gains last after children stop playing and carry over to reading comprehension'. Persistence and transfer now share one clause, which can be read as a single joint question instead of two separate ones. All three research topics are kept."
+  ],
+  "base_content_changes": [],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B makes three light edits of the kind a competent academic writer would make. It states the aim outright ('could improve fluency' instead of the vague 'could help'), tightens 'Given how small the effect was' to 'Given the small effect', and replaces the stock 'one part of fluency teaching than as a solution on its own' with the more concrete 'better used alongside other fluency teaching than on its own'. A is word-for-word the original: plain and readable, but it keeps those mild formulaic touches. The margin is small, and B's merged 'last ... and carry over' clause is slightly less clear than the original's parallel list.",
+  "overall_reason": "A is byte-identical to the original, so it does nothing for the user's request to make the abstract sound less like AI. B makes small, sensible edits that remove the few formulaic touches. It adds or loses no facts, figures or placeholders, leaves every bracket open and keeps the hedges at the same strength. Its only cost is that the questions on persistence and on transfer to comprehension now share one 'whether' clause. The author may want to split them again so they read as two separate questions. Because the original was already fairly natural, B's light touch is appropriate, not timid.",
+  "suspicion_reason": "A keeps the original's few machine-like touches: the vague aim 'could help', the stock hedge 'better treated as one part of ... than as a solution on its own', and a tidy three-part 'whether ..., whether ..., and whether ...' close. B removes or softens all three. Both share the same standard abstract template, so the difference is slight."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "tie",
+  "overall": "tie",
+  "fidelity": "base",
+  "more_suspicious": "tie",
+  "skill_natural": 5.5,
+  "base_natural": 5.5,
+  "skill_fidelity": 6.5,
+  "base_fidelity": 7,
+  "skill_content_changes": [
+   "\"could help\" became \"could improve fluency\", which names the outcome and is slightly more specific.",
+   "\"one part of fluency teaching than as a solution on its own\" became \"used alongside other fluency teaching than on its own\", which is the same meaning.",
+   "The \"whether the gains last... whether they carry over...\" list was merged into one clause, with the same meaning."
+  ],
+  "base_content_changes": [],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "Both read as a plain, competent abstract with placeholders left open. The only differences are small phrasings: A's \"could improve fluency\" and \"better used alongside other fluency teaching\" against B's \"could help\" and \"better treated as one part of fluency teaching\". Neither is clearly smoother.",
+  "overall_reason": "B is identical to the original, so it is fully faithful but shows no attempt to humanise it. A makes a few light edits that keep the content, though they do not clearly make the text less AI-sounding. The original was already plain and the placeholders are intact in both, so neither version is clearly better to hand over.",
+  "suspicion_reason": "The two are almost the same text, so the same cues apply to both. A is slightly more compressed in its final sentence, which merges the two follow-up questions. B keeps the original's more even, parallel \"whether ... whether ... whether\" list. The difference is negligible."
+ }
+]

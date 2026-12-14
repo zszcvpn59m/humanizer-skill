@@ -1,0 +1,77 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 3,
+  "base_natural": 6,
+  "skill_fidelity": 4,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Deleted 'Put simply, we sold more, but each sale cost more to win and more of those sales came back.' This was the summary's main takeaway in plain language.",
+   "Deleted 'Revenue growth is real, but margins and unit economics deserve closer attention than the headline figure suggests.' The board loses the explicit warning about margins and unit economics.",
+   "Finding 1 heading 'Revenue growth remained healthy.' was replaced with the bare figures, so the 'healthy'/'remained' judgement is gone.",
+   "Deleted 'That is a meaningful increase and shows demand holding up.' The claim that demand is holding up is lost.",
+   "Finding 4: deleted 'Launching two new product lines is a strategic step that broadens what we offer and creates new reasons for customers to buy.' The stated benefit of the new lines is lost; only the heading 'Product range expanded' remains.",
+   "Outlook: deleted 'The business is growing, but the quality of that growth needs work.'",
+   "'a clear Q1 timeline' became 'a Q1 timeline'.",
+   "Trivial wording changes: 'established range' became 'existing range' and 'warehouse project' became 'warehouse move'. All figures are kept."
+  ],
+  "base_content_changes": [
+   "Dropped the opening judgement 'Q3 brought solid top-line growth along with clear signs that the growth is getting more expensive'. Its substance survives in 'The growth itself is real' and 'each sale cost more to win'.",
+   "Evaluative headings became topic labels. 'Returns rose sharply' loses 'sharply'. 'Revenue growth remained healthy' loses 'healthy/remained', though 'demand is holding up' is kept in the body.",
+   "Filler dropped: 'That is a meaningful increase' and 'is a strategic step'.",
+   "'Separating the two will matter when we plan...' became 'We need to separate the two before we plan...'. This is slightly firmer and adds a sequencing requirement.",
+   "'growth will erode profitability rather than improve it' became 'the more we grow, the less profitable we become'. Same point, slightly more absolute.",
+   "'has been pushed to Q1' became 'has slipped to Q1'. This implies an unplanned delay rather than a decision, which fits the original's own 'slipping again'.",
+   "'the quality of that growth needs work' became 'Now we need to make that growth pay'. This narrows 'quality' to profitability.",
+   "Warehouse section: the 'especially with more products and more returns' emphasis is folded into the first sentence, 'clear' is dropped from 'clear Q1 timeline', and 'until then' is added to the contingency plan. All figures are kept."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B is written as plain first-person prose under topic headings, with varied sentence lengths and concrete lines like \"each sale cost more to win and more of those sales came back\". It reads like a managing director reporting to the board. A mostly just deletes sentences from the draft. It keeps the template and the stock phrasing (\"Q3 brought solid top-line growth along with clear signs that...\", \"growth will erode profitability rather than improve it\"), so it still sounds like the draft the user complained about. Its first finding heading now only repeats the figures, which doesn't match the other four headings. B has a few weak spots of its own: two slogan-like beats and a redundant \"until then\".",
+  "overall_reason": "Both versions keep every figure. B actually changes the voice the user objected to, and it keeps the reasoning the board needs: the unit-economics warning, that demand is holding up, and why the new lines matter. A barely changes the register. It gets shorter by cutting the summary's key \"so what\", so it is both less human-sounding and less faithful. B is the one to hand over, perhaps after trimming \"until then\" and one of the slogan-like beats.",
+  "suspicion_reason": "A keeps the typical LLM report layout. It has an \"Executive Summary and Key Findings\" title and five bold, numbered claim headings (\"Returns rose sharply.\", \"Product range expanded.\"). Each is followed by a paragraph built the same way that ends in a recommendation. A also keeps template sentences such as \"brought solid top-line growth along with clear signs that\" and \"X rather than Y\". B has some tells too: the short punchy beats \"The growth itself is real.\" and \"The business is growing. Now we need to make that growth pay.\", and a neat one-paragraph-per-heading layout. But its contractions, \"we\" voice and plain topic labels read more like a person."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 3,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Almost no change. Dropped 'That is a meaningful increase and shows demand holding up' and 'strategic step'.",
+   "'Put simply, we sold more...' paragraph removed, so the summary's key sentence about margins and unit economics is lost.",
+   "Dropped 'the quality of that growth needs work' from the Outlook.",
+   "'clear Q1 timeline' became 'Q1 timeline'.",
+   "All numbers are unchanged."
+  ],
+  "base_content_changes": [
+   "Dropped 'Revenue growth remained healthy' and 'meaningful increase' evaluative framing; now 'demand is holding up'. Meaning intact.",
+   "Added 'the more we grow, the less profitable we become', a stronger paraphrase of 'growth will erode profitability'.",
+   "'Strategic step' removed from the new product lines section; the point is kept.",
+   "Outlook changed from 'quality of that growth needs work' to 'Now we need to make that growth pay'. Same idea.",
+   "Added 'handling more products and more returns than before'. Close to the original's 'more products and more returns to handle'.",
+   "All numbers are unchanged: 12%, CHF 1.84 million, 8% to 11%, 3 points, about 37%, 23%, Q1, Q4, two lines."
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "'near twice as fast as revenue' is in the original, not invented. 'so we can decide early' is also from the original. Nothing is invented."
+  ],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A restructures into plain topical sections, varies sentence rhythm, and uses contractions (\"That's\", \"doesn't\"), so it sounds like a finance lead writing for a board. B keeps the original's bold numbered \"Key Findings\" headings, its \"Executive Summary\" framing and nearly all of its sentences, so it reads as a light trim and still looks machine-made.",
+  "overall_reason": "Both keep every number and every hedge ('probably', 'too early to say'). A actually fulfils the request to sound like a person, with new structure, contractions and a more direct voice. B changes little, so the AI feel the user complained about remains, and it also loses the 'we sold more but each sale cost more' summary.",
+  "suspicion_reason": "B keeps the original's template: the title with a colon subtitle, bold numbered findings with headline-style statements (\"Customer acquisition became more expensive.\"), and almost every original sentence word for word. A has been rewritten with plainer headings and a personal tone. A's tidy section structure and some parallel phrasing (\"The growth is real. ...\") are still faintly AI-like, but much less than B."
+ }
+]

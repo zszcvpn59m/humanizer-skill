@@ -1,0 +1,67 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "tie",
+  "overall": "skill",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 6,
+  "base_natural": 6,
+  "skill_fidelity": 6.5,
+  "base_fidelity": 5.5,
+  "skill_content_changes": [
+   "Title changed to 'ERP migration update for the steering committee'. The meaning is the same.",
+   "Go-live: drops 'The 3 March date holds'. It repeated 'not proposing to move the 3 March date', so nothing real is lost.",
+   "Go-live: 'our buffer before cutover' becomes 'the buffer we had before cutover'. The past tense hints that the buffer is gone, though 'eaten into' still makes the loss partial.",
+   "Budget: drops the 'One risk to flag:' label and moves the risk sentence ahead of the review and forecast commitment. The 'could grow' hedge and the promise to show that scenario separately are kept.",
+   "Small rewordings that keep the meaning: 'If we have not closed the gap' becomes 'If we miss that date', 'migration progress' becomes 'migration', '3 March date' becomes '3 March go-live', and the separate sentence 'We are 4% over budget' is merged into 'Most of the 4% overrun'."
+  ],
+  "base_content_changes": [
+   "Opening summary drops 'Two issues need the committee's attention'. The delay and the overrun are now simply reported after 'but', so the explicit request for the committee's attention is gone from the top. The closing section still asks the committee to note both.",
+   "Go-live: drops 'The 3 March date holds'. It repeated 'not proposing to move it', so nothing real is lost.",
+   "Go-live: joins two statements with a causal 'so' ('can absorb the migration delay for now, so we are not proposing to move the 3 March date'). The original only put them side by side, although the reasoning was implied.",
+   "Go-live: 'any further slip would quickly spread to other workstreams' becomes 'If migration slips any further, they will slip with it'. 'Quickly' is lost, 'other workstreams' is narrowed to testing and cutover preparation, and the knock-on effect is now stated as a firm, equal slip rather than an impact that spreads.",
+   "Budget: drops the 'One risk to flag:' label. The 'could grow' conditional still carries the risk, but it is no longer explicitly called a risk."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "Both read like a competent PM wrote them, and their strengths cancel out. A has the more personal voice ('...before cutover, though', 'they will slip with it') and fixes the original's ambiguous 'it'. But its Data migration section opens with two choppy sentences that repeat the summary, and its budget paragraph comes back to the forecast after the risk. B is better organised for a committee: the decision comes first in Go-live, the request for attention is at the top, and the risk sits next to the forecast. But it keeps the vague 'spread to other workstreams' and the ambiguous 'it has eaten into the buffer we had'.",
+  "overall_reason": "B. Both versions keep every number, date and placeholder, and both read as if a person wrote them, so faithfulness decides it. B keeps the request for the committee's attention at the top and the original's wording about the knock-on risk. It also reorders the budget paragraph so the risk sits next to the forecast that will cover it. A's edits are small but lose things for no reason: the request for attention, 'quickly', and the broader 'other workstreams'. Its slightly plainer voice is not enough to make up for that. In B, the only things I would still change are the 'two issues:' opener, which sounds a little formulaic, and the ambiguous 'it'.",
+  "suspicion_reason": "B, by a small margin. It keeps more of the original's scaffolding: the 'two issues: X, and Y' setup with a colon, the generic 'would quickly spread to other workstreams', and a run of neat 'X, but/so Y' sentences that ends in a smooth 'with that scenario shown separately so...' clause. A breaks these into plainer, slightly uneven sentences and adds a conversational 'though', so it reads more like someone typing up an update. Neither version has a strong tell."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Drops the 'One risk to flag' framing but keeps the content",
+   "'Mainly due to' kept; 'The delay of about two weeks' restated; 'If we have not closed the gap' became 'If we miss that date', which shifts the trigger slightly from not closing the gap to missing the date",
+   "'The 3 March date holds' is dropped, but the 'not proposing to move it' sentence stays"
+  ],
+  "base_content_changes": [
+   "'We remain on track' kept; the sentence 'Two issues need the committee's attention' is dropped",
+   "'If we have not closed the gap by then' became 'If we are still behind by then', a close equivalent",
+   "'The 3 March date holds' is dropped, but the 'not proposing to move it' sentence stays",
+   "'Any further slip would quickly spread to other workstreams' became 'they will slip with it', which loses 'other workstreams' and 'quickly'"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [
+   "Stray blank line before the 'VERSION B' marker at the end (formatting artefact of the prompt, not the text)"
+  ],
+  "natural_reason": "B opens with one plain sentence and keeps the original's easy order. Its Budget section states the figure first and then the risk, which reads like a person reporting. A turns the overrun into \"Most of the 4% overrun comes from...\" and a stacked \"The overrun could grow if...\" and is a bit more compressed and formal. A's \"eaten into the buffer we had before cutover\" and the opening \"We need the committee's attention on two issues\" are fine but slightly stiffer.",
+  "overall_reason": "Both keep every number, date and placeholder. A is slightly closer to the original's content, but its wording is the more stiff and report-like of the two. B flows better and sounds more like a person wrote it. Its small losses ('other workstreams', 'quickly') are minor. I would hand B to the user.",
+  "suspicion_reason": "A keeps more of the original's tidy, parallel phrasing (\"We need the committee's attention on two issues\", \"any further slip would quickly spread to other workstreams\"). Its Budget paragraph uses balanced, report-like sentences. B has more varied sentence length and a direct tone (\"If migration slips any further, they will slip with it\"), though it repeats \"about two weeks late\" in the migration section."
+ }
+]

@@ -1,0 +1,70 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Title drops 'Incident Summary:' and is now just 'Website outage on Tuesday, [date]', so the document-type label is lost.",
+   "Dropped the '## Summary' subheading. No facts are affected.",
+   "Cause: the general definition 'A database migration is a planned change… usually made so the website can support new features' becomes a statement about this migration ('The migration was a planned change…') plus 'We usually make changes like this…'. The explanation survives, but it no longer reads as a definition of the term for non-technical readers.",
+   "Cause: adds an explicit causal 'so' ('so the site stayed offline'). This matches what the original implied.",
+   "Item 2: 'Try' becomes 'Run', and 'so problems show up in testing rather than in front of customers' becomes 'to catch problems before they reach customers'. 'In testing' is now only implied, and the meaning is equivalent.",
+   "Item 4: 'Run migrations outside peak hours in an agreed window' becomes 'Schedule migrations for an agreed window outside peak hours', and 'give customers advance notice' becomes 'tell customers in advance'. The meaning is equivalent.",
+   "Items 1 and 3 are unchanged, including their bold labels."
+  ],
+  "base_content_changes": [
+   "Dropped the '## Summary' subheading; the opening paragraph now sits directly under the title. No facts are affected.",
+   "Removed the bold item labels (Post-incident review, Testing on realistic data, Rollback plans, Maintenance windows). 'Post-incident review' and 'maintenance window' are worked into the sentences. The terms 'rollback' and 'realistic data' are gone, although the item bodies still describe both.",
+   "Item 3: the purpose clause 'so a failure costs minutes rather than hours' becomes a separate expectation, 'If one fails, we should be back to normal in minutes rather than hours'. The 'should' softens it slightly and turns the goal of the rule into a prediction.",
+   "Item 2: 'so problems show up in testing rather than in front of customers' becomes 'so we catch problems in testing before customers see them'. Read literally, 'before' is a touch weaker than 'rather than', but the idiomatic meaning is the same.",
+   "Item 4: 'Run migrations outside peak hours in an agreed window' becomes 'Schedule migrations for an agreed maintenance window outside peak hours'. The meaning is equivalent.",
+   "Cause: 'had the database working again' becomes 'got the database working again', and the 'which left…' clause is split into its own sentence. The meaning does not change. The definition of a database migration is kept word for word."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like a plain incident note from a competent ops lead. The action items are ordinary numbered sentences that open with verbs (\"Run…\", \"Test…\", \"Schedule…\"), and its quirks are the kind people leave in: item 3 switches to a policy statement, and item 2 says \"test… in testing\". B has the better title, and its Cause paragraph sounds more spoken (\"We usually make changes like this\"). But every action item still opens with a bolded label, and two items are copied word for word from the draft, so the most template-like part of the original is still there.",
+  "overall_reason": "Both versions keep every fact, figure, owner/due slot and placeholder, and neither invents anything. Their small wording shifts roughly cancel out. A softens item 3 with \"should\" and drops the \"rollback\" label. B drops \"Incident Summary\" from the title and turns the definition of a database migration into a statement about this one. The user asked for the summary to read less like AI, and A does that where it matters most: it removes the bolded-label scaffolding from the action list and turns each item into a plain sentence a manager can still scan easily. B mostly improves the title and the Cause paragraph but leaves the action list almost exactly as drafted, so it does less of what the user wanted.",
+  "suspicion_reason": "B keeps the inline-header list on all four action items: a bold noun-phrase label, a full stop, then an imperative sentence. It also keeps the tidy \"so a failure costs minutes rather than hours\" contrast. These are the most recognizable machine-formatting features of the draft. A's remaining tells are mild: a colon-style title (\"Incident summary: …\") and one \"rather than\" in item 3. Otherwise it reads as plain numbered prose."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Removed the 'Summary' heading; the opening paragraph now follows the title directly.",
+   "Title shortened by dropping 'Incident Summary:'.",
+   "Reworded 'Try every migration' to 'Run every migration'.",
+   "Maintenance windows item reordered, but the meaning is unchanged.",
+   "Cause section now says migrations are 'usually' made for new features, framed as 'We usually make changes like this' (a mild shift to a statement about the company's habits)."
+  ],
+  "base_content_changes": [
+   "Removed the 'Summary' heading; title kept as 'Incident summary: ...'.",
+   "Removed the bold item labels.",
+   "Rollback item changed from 'a failure costs minutes rather than hours' to 'we should be back to normal in minutes rather than hours'; the 'should' is a slight hedge and the claim is now about recovery time.",
+   "'Try every migration' became 'Test every migration'."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B drops the bolded run-in labels and turns the steps into plain action sentences, which reads like a person's memo. It rewrites the closing \"so a failure costs minutes\" line as \"we should be back to normal in minutes\", which is natural but a little softer. A keeps the bold-label list pattern and some stock phrasing (\"costs minutes rather than hours\"), so it reads slightly more templated.",
+  "overall_reason": "Both keep all facts, numbers and placeholders. B reads more like a person wrote it for management, with no bold-label list pattern. A is also clean and arguably clearer to skim because of its labels, but it looks more templated. B's added 'should' is a small softening that doesn't change the facts.",
+  "suspicion_reason": "A keeps the bold header-plus-fragment list items and the \"Testing on realistic data\" style labels, which are typical machine-written structure. B's sentence-style items look more human. B's cause paragraph still carries the original's definitional opening, but that is minor."
+ }
+]

@@ -1,0 +1,76 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 4,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 4,
+  "skill_content_changes": [
+   "The headline 'Neu bei uns: das Startup-Paket' becomes 'Unser neues Startup-Paket'. The meaning is the same.",
+   "The three-part problem statement (product, customers, growing team) is merged into one sentence. All three items are kept.",
+   "'Darum gibt es bei uns ab sofort ein Paket für junge Unternehmen' becomes 'Mit dem Startup-Paket übernehmen wir das ab sofort für junge Unternehmen'. All the content is kept, and the firm taking over the work is now stated outright.",
+   "'Gerade in der Aufbauphase … ist das viel wert' is folded into the sentence about knowing the costs. The evaluation 'ist das viel wert' and the emphasis of 'Gerade' are lost, and the build-up phase now frames the knowing rather than the value judgment.",
+   "'Überraschungen auf der Rechnung gibt es keine' becomes 'werden von keiner Rechnung überrascht'. The meaning is essentially the same.",
+   "'in Winterthur zu Hause' becomes 'Wir sind in Winterthur.' The sense of being rooted in the town is lost."
+  ],
+  "base_content_changes": [
+   "The headline 'Neu bei uns: das Startup-Paket zum Fixpreis' becomes an opening sentence with an indefinite article ('ein Startup-Paket'). No facts are lost, but the package is less clearly presented as a named product.",
+   "'hat genug anderes zu tun' plus three examples is reduced to 'denkt zuerst ans Produkt und an die ersten Kunden'. The point about a possibly growing team ('vielleicht wächst schon das Team') is dropped.",
+   "'Belege und Abrechnungen bleiben liegen' becomes 'Die Buchhaltung rutscht nach hinten … Stapel Belege'. 'Abrechnungen' is dropped, so 'Das nehmen wir Ihnen ab:' now refers only to bookkeeping, while the list also covers payroll and VAT.",
+   "The bridge 'Darum gibt es bei uns ab sofort ein Paket für junge Unternehmen' is cut. 'ab sofort' and the stated target group 'für junge Unternehmen' disappear; the newness is still carried by 'Neu' and the audience by 'Wer gründet'.",
+   "'Alles zu einem festen Preis. So wissen Sie von Anfang an, was die Administration kostet.' is condensed to 'festen Betrag, den Sie von Anfang an einplanen können'. The core benefit is kept and the word 'Administration' is gone.",
+   "The promise 'Überraschungen auf der Rechnung gibt es keine' is dropped.",
+   "The value argument 'Gerade in der Aufbauphase, wenn jeder Franken zählt, ist das viel wert' is dropped entirely, including the local touch 'Franken'.",
+   "'in Winterthur zu Hause' becomes 'Wir sitzen in Winterthur', which weakens the sense of being rooted in the town.",
+   "'Und die kommen beim Gründen bestimmt' (questions will surely come up) is dropped.",
+   "'was das Paket genau umfasst' becomes the more colloquial 'was im Paket genau drin ist'. The meaning is the same."
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "The concrete image 'irgendwann liegt ein Stapel Belege auf dem Tisch' is not in the original. It elaborates on 'Belege bleiben liegen' and is harmless, but it is added material."
+  ],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like a Swiss copywriter wrote it. It uses idiomatic local phrasing ('Neu bieten wir … an', 'Wir sitzen in Winterthur') and short, plain sentences with one concrete image, and the stock flourishes are gone. B mostly joins the original's short sentences into longer ones, so the triad and the stock phrases stay, and some spots become clumsy. The first sentence switches from infinitives to a main clause ('…die ersten Kunden zu betreuen, und vielleicht wächst schon das Team'). The price paragraph packs three ideas into one heavy sentence, and 'Wir sind in Winterthur.' is flat.",
+  "overall_reason": "The user's complaint is that the post sounds machine-made. A fixes that convincingly and keeps every hard fact: the new fixed-price package, the three services (bookkeeping, payroll, VAT with the ESTV), Winterthur, personal contact, the call to action and the hashtags. What it cuts are supporting points: no surprises on the bill, every franc counting in the build-up phase, the growing team, and the line that questions will come. The user may want to restore one sentence on budgeting in the build-up phase. B is more complete, but it reads like the original reflowed into longer sentences, keeps the stock phrases and adds clumsy spots. Someone who found the original too AI-like would probably not be satisfied with it.",
+  "suspicion_reason": "B keeps the original's marketing skeleton: the headline fragment, the triad of product, customers and team, 'wenn jeder Franken zählt', 'von keiner Rechnung überrascht' and the aside 'und beim Gründen tun sie das bestimmt'. Its long sentences read like the source text reflowed so that every point survives. A drops the triad and the stock phrases and sounds like everyday Swiss business writing. Its only slightly crafted touch is the 'Stapel Belege auf dem Tisch' image."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 4,
+  "base_natural": 5.5,
+  "skill_fidelity": 6.5,
+  "base_fidelity": 4.5,
+  "skill_content_changes": [
+   "Fixpreis reasoning kept, including the 'jeder Franken zählt' point and the no-surprises claim",
+   "'Neu bei uns' reframed as 'neues ... Paket'; otherwise content close to the original",
+   "Ab sofort kept"
+  ],
+  "base_content_changes": [
+   "Lost the 'ab sofort' timing",
+   "Lost the 'jeder Franken zählt' / early-stage cost argument and the explicit 'no surprises on the invoice' promise; 'Fixpreis' became 'fester Betrag, den Sie einplanen können'",
+   "Lost the 'Und die kommen beim Gründen bestimmt' remark about questions",
+   "Added the 'Stapel Belege auf dem Tisch' image replacing 'Belege und Abrechnungen bleiben liegen'",
+   "'Abrechnungen' dropped from the neglected tasks; 'vielleicht wächst schon das Team' dropped"
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "'ein Stapel Belege auf dem Tisch' is a new concrete image, mild embellishment"
+  ],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads like a short, plain post a Treuhänder would write: concrete image (Stapel Belege), simple sentences, and the same rhythm as everyday speech. A keeps the original's structure but adds clumsy, over-stuffed sentences (\"Mit dem Startup-Paket übernehmen wir das ab sofort\", \"Tauchen Fragen auf, und beim Gründen tun sie das bestimmt, erreichen Sie uns persönlich\") and a stiff title. B's \"Sie zahlen dafür einen festen Betrag\" is a bit bland but fine.",
+  "overall_reason": "The user asked for a more natural text, and B delivers that with cleaner sentences and no clumsy comma constructions. It does drop some original points (no-surprise promise, ab sofort, growing team), which is a real fidelity cost, but the core offer and call to action are intact. A is more faithful but reads stiff and still sounds like marketing copy.",
+  "suspicion_reason": "A still carries the original's marketing-style flourishes (\"wenn jeder Franken zählt\", \"von keiner Rechnung überrascht\"), a heavy long opener with stacked clauses and a heading-like title. Its rewording is mechanical and the commas around the inserted \"und beim Gründen tun sie das bestimmt\" read awkward. B is tighter and less polished-sounding, though \"Das nehmen wir Ihnen ab\" and the tidy tricolon are mildly generic."
+ }
+]

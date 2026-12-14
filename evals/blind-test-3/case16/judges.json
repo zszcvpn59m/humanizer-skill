@@ -1,0 +1,72 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "tie",
+  "skill_natural": 5.5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped the reason sentence \"We'd rather move the date than launch a shop that can't take orders.\"",
+   "\"following up with [payment provider] closely\" became \"chasing [payment provider] for the approval\". \"Closely\" is gone.",
+   "\"We're still waiting for [payment provider] to approve it\" became \"[payment provider] still hasn't approved\". The fact is the same, but the blame now falls a little more pointedly on the provider.",
+   "The sign-off changed from \"Best regards\" to \"Thanks,\". This is an unrequested guess at the writer's voice, not a change of fact.",
+   "The subject changed from \"moving to\" to \"pushed back to\". Only the wording differs.",
+   "\"15 to 20 minutes should be enough\" became \"It shouldn't take more than 15 to 20 minutes\". The meaning is the same.",
+   "\"in the meantime\" became \"before then\". The meaning is the same."
+  ],
+  "base_content_changes": [
+   "Dropped the reason sentence \"We'd rather move the date than launch a shop that can't take orders.\"",
+   "\"following up with [payment provider] closely\" became \"chasing [payment provider]\". \"Closely\" is gone, but \"chasing\" carries much of the same urgency.",
+   "\"we can't go live until they do\" became \"we can't go live yet\". The previous clause (\"Without that approval\") now implies that going live depends on the approval instead of saying so.",
+   "\"customers wouldn't be able to pay\" became \"customers can't pay\". A hypothetical became a flat statement, which changes almost nothing.",
+   "The suggestion \"I'd also suggest a short call\" became the direct request \"Could we also have a quick call this week?\". This changes the tone, not the content.",
+   "Added \"Unfortunately,\" at the start, which changes only the tone."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "Both read like a competent account lead wrote them, and the margin is narrow. A's opening gives the news, the cause and the consequence in three short sentences, it asks for the call directly, and \"Best regards\" suits a bad-news note to a client. B is a little tighter in the call paragraph, but its first sentence runs past 30 words with the date range and the reason packed together. \"Without that approval customers can't pay\" has no comma after \"approval\", which can trip the reader for a moment. Signing off \"Thanks,\" right after an apology also fits awkwardly.",
+  "overall_reason": "The two are close. Both keep every fact, date placeholder and commitment, and both lose only the \"We'd rather...\" line. I would hand over A. Its opening is easier to take in at a glance, its request for the call is direct and friendly, and it keeps a sign-off that suits a client getting bad news. B is just as faithful and slightly tighter in the call paragraph. For this reader, though, it carries a few small minuses: the long first sentence, the missing comma in \"Without that approval customers\", the slightly pointed \"still hasn't approved\" and the switch to \"Thanks,\".",
+  "suspicion_reason": "Both versions remove the original's clearest tells: \"I need to let you know\", \"The reason is...\", the \"We'd rather move the date than launch a shop that can't take orders\" line and \"following up closely\". Both keep the same few stock phrases: \"go through where things stand\", \"on your end\", \"straight away\" and \"confirm the go-live with you\". Each has small human touches. A has \"just let us know\" and a direct question. B has \"We've had to\", \"still hasn't approved\" and \"Thanks,\". Each also keeps a little template rhythm. A opens with the stock \"Unfortunately,\" and closes with \"Best regards\". B keeps the tidy three-sentence pattern in paragraph 2 and the \"I'd suggest ... to go through where things stand\" frame. Neither stands out as more machine-like."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "base",
+  "skill_natural": 5,
+  "base_natural": 5.5,
+  "skill_fidelity": 5.5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Drops 'We'd rather move the date than launch a shop that can't take orders' (the rationale sentence).",
+   "Reason is merged into the opening sentence; the 'payment integration' is now explicitly 'still hasn't approved', which keeps the meaning.",
+   "Subject changed to 'pushed back to [new date]'; meaning kept.",
+   "'Following up closely' becomes 'chasing', slightly less formal; 'closely' lost.",
+   "Call: 'I'd also suggest' becomes 'I'd suggest', and adds a duration cap 'shouldn't take more than 15 to 20 minutes', which firms up the original 'should be enough'."
+  ],
+  "base_content_changes": [
+   "Drops 'We'd rather move the date than launch a shop that can't take orders'.",
+   "Adds 'Unfortunately' and 'yet' in 'can't go live yet'; slight softening, meaning unchanged.",
+   "'Following up closely' becomes 'chasing'; 'closely' lost.",
+   "Call is framed as a question ('Could we also have a quick call?') instead of a suggestion; the content is the same."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [
+   "Sign-off changed to 'Thanks,', a small register shift, but not an error."
+  ],
+  "base_surface": [],
+  "natural_reason": "B keeps the original's plain, warm voice and its natural flow (\"Could we also have a quick call this week? ... 15 to 20 minutes should be enough.\"). A is more compressed and slightly more formal (\"I'd suggest we have a short call\", \"It shouldn't take more than\"), and its opening sentence is long and clause-heavy. Both are competent, but B reads a little more like a person talking to a client.",
+  "overall_reason": "Both drop the same rationale sentence and keep all facts and placeholders, but B changes less, keeps the sign-off and the call suggestion's meaning, and reads smoothly. A tightens more, which gives a cleaner opening, but it hardens 'should be enough' into a cap and gives up the original's voice. B is the safer, slightly more natural handover.",
+  "suspicion_reason": "B stays very close to the original wording (\"Best regards\", \"straight away\", \"go through where things stand\", \"just let us know\"). The rhythm and polite boilerplate are essentially unchanged, so it still carries the original's smooth, tidy tone. A changes more of the phrasing and the sign-off, so it reads slightly less like the source text, though its own phrasing is also generic."
+ }
+]

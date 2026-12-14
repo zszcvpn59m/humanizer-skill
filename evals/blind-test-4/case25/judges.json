@@ -1,0 +1,63 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped the evaluative sentence \"Die Richtung stimmt.\", losing the original's judgement that the slight rise in satisfaction is a positive trend.",
+   "Slightly weaker hedge: \"mögliche Massnahmen prüfen\" became \"Massnahmen prüfen\" (the following \"Infrage kommen etwa\" still marks the options as candidates).",
+   "Structural only: removed the lead-in \"Die wichtigsten Ergebnisse in Kürze:\" and the labels Beteiligung/Zufriedenheit/Kritik, and merged the three bullets into one paragraph. No figures lost (2026, 78 %, mehr als drei Viertel all kept)."
+  ],
+  "base_content_changes": [
+   "Dropped the evaluative sentence \"Die Richtung stimmt.\" (same loss as A).",
+   "The term \"Rücklaufquote\" is gone: the sentence now reads \"Teilgenommen haben 78 % der Mitarbeitenden\". The figure is unchanged and matches the original's own equation of the two, but the survey-specific term is lost.",
+   "\"zeitnah\" became \"möglichst bald\": almost the same meaning, slightly more urgent.",
+   "Options regrouped: \"klare Vergaberegeln, zusätzliche Parkflächen oder Anreize\" became \"klare Vergaberegeln oder zusätzliche Parkflächen, aber auch Anreize\". The same three options remain, but \"aber auch\" sets the incentives apart, a slight shift in emphasis.",
+   "Structural only: removed the lead-in and labels, reworded the heading \"Nächste Schritte (Vorschlag)\" to \"Vorschlag für das weitere Vorgehen\" (same meaning), and changed \"Grösster Kritikpunkt ist\" to \"Am meisten kritisiert wurde\" (same meaning)."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads like a competent Swiss writer. \"Teilgenommen haben 78 % der Mitarbeitenden, also mehr als drei Viertel\" puts the restatement into one smooth sentence, a paragraph break separates participation from the findings, and \"Vorschlag für das weitere Vorgehen\" and \"mit dem ÖV, dem Velo\" are idiomatic. A puts everything into one paragraph of short statements. It also splits the figure from its restatement (\"Die Rücklaufquote liegt bei 78 %. Weil mehr als drei Viertel … teilgenommen haben, …\"), so the repetition stands out and the \"Weil\" sentence feels heavy.",
+  "overall_reason": "Both keep every figure (2026, 78 %, mehr als drei Viertel), invent nothing, use correct Swiss spelling, and both drop the empty \"Die Richtung stimmt.\". A keeps more of the original wording (\"Rücklaufquote\", \"zeitnah\") but drops the hedge \"mögliche\". B keeps \"mögliche\" but makes a few small wording changes that alter no facts, so fidelity is effectively equal. B is clearly the more natural and idiomatic text for a St. Gallen executive board, so B is the version to hand over. A is acceptable but stiffer.",
+  "suspicion_reason": "A's opening paragraph is a flat run of five short statements. It reads like bullet points turned into prose by rote, with a forced causal \"Weil\" sentence that repeats the 78 % in words. B varies its syntax (inversion, the appositive \"also\", \"damit\", \"aber auch\") and reads like a person wrote it. Neither has strong tells, so the difference is small."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped 'Die Richtung stimmt.'",
+   "Dropped 'mögliche' before 'Massnahmen prüfen', which slightly weakens the hedge",
+   "Participation reworded as a causal clause ('Weil ... sind die Ergebnisse breit abgestützt'), which is acceptable"
+  ],
+  "base_content_changes": [
+   "Dropped 'Die Richtung stimmt.'",
+   "'Rücklaufquote' replaced by 'Teilgenommen haben 78 %' (no change in meaning)",
+   "Heading changed to 'Vorschlag für das weitere Vorgehen'",
+   "'Anreize' introduced with 'aber auch', which slightly sets them apart from the other options"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like a short memo written by a person. The sentences vary in length and are linked (\"also mehr als drei Viertel\", \"damit\", \"aber auch\"). B is a block of five short, even sentences, and its bullets are bare fragments. B is clean and correct, but a little stiff.",
+  "overall_reason": "The figures (78 %, more than three quarters) are intact in both versions, and the content is equivalent. A sounds more natural to a board and keeps the hedge \"mögliche Massnahmen\". B stays closer to the original's structure but reads more mechanical and loses \"mögliche\".",
+  "suspicion_reason": "B keeps the original's template wording: the heading \"Nächste Schritte (Vorschlag)\" with its parenthesis, and the plain list \"klare Vergaberegeln, zusätzliche Parkflächen oder Anreize\". Its sentences are uniformly short and equally weighted. It reads as a light reshuffle of the original. A has more variety in rhythm and phrasing."
+ }
+]

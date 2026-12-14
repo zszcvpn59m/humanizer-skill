@@ -1,0 +1,233 @@
+[
+ {
+  "query": "here's the intro to my master's thesis, I drafted it with ChatGPT last night and my supervisor will notice for sure. can you make it sound like a person wrote it? don't touch the citations.\n\nRemote work has fundamentally transformed the modern workplace. In today's rapidly evolving landscape, organizations must navigate a complex tapestry of challenges (Smith, 2021). Moreover, it is important to note that productivity outcomes vary significantly across sectors (Lee & Park, 2020).",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Kannst du diesen LinkedIn-Post überarbeiten? Der klingt total nach KI, vor allem der Schluss mit den drei Learnings. Soll aber weiterhin nach mir klingen.\n\nAm Sonntag bin ich meinen ersten Halbmarathon gelaufen. Drei Dinge habe ich dabei gelernt, die auch im Job gelten: 1. Vorbereitung schlägt Talent. 2. Das Tempo macht den Unterschied. 3. Gemeinsam kommt man weiter. Was sind eure Learnings?",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "ich hab den quartalsbericht mit claude vorgeschrieben, bitte mach ihn natürlicher, er geht morgen an die Geschäftsleitung. Zahlen dürfen sich nicht ändern. Datei liegt unter berichte/Q3_bericht.md",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": "error_max_turns",
+  "pass": true
+ },
+ {
+  "query": "Why does this paragraph read like AI? I wrote it myself but my editor flagged it and I can't see what she means.\n\nOur approach is not just faster, it is fundamentally more reliable. By combining three core principles, namely clarity, consistency and care, we deliver results that matter. Ultimately, the outcome speaks for itself.",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "humanize the attached report (report_draft.md). keep every number and the table exactly as they are, it's going to the board on Friday",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": "error_max_turns",
+  "pass": true
+ },
+ {
+  "query": "Entferne bitte die KI-Floskeln aus dieser Mail an unseren Lieferanten, sie soll aber höflich bleiben und beim Sie bleiben:\n\nSehr geehrter Herr Keller, ich hoffe, diese Nachricht erreicht Sie wohlauf. Ich schreibe Ihnen, um Sie darüber zu informieren, dass sich die Lieferung leider verzögert. Zögern Sie nicht, mich bei Fragen zu kontaktieren.",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "this about-us copy for our bike shop website feels generic and robotic. can you make it sound more like us? draft first, then two paragraphs from our old newsletter so you can hear how we actually write.\n\nDRAFT:\nAt Kettenblatt, we believe every bike deserves a second life. Our passionate team combines craftsmanship, sustainability and community to deliver exceptional refurbished road bikes. Whether you're a seasoned cyclist or just starting out, we're here to help you find the perfect ride.\n\nNEWSLETTER:\nThe Bianchi from the last batch is gone, sorry. We had three people asking on the same Saturday, which has never happened before. Next week Lukas finishes a 1987 Colnago that came in with a seized seatpost, so if you ride 56 cm, come and look.",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Can you check my cover letter for AI writing patterns before I send it? I used Gemini for the first draft and then edited a bit. I'd like to know what still gives it away and have it fixed.",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": "error_max_turns",
+  "pass": true
+ },
+ {
+  "query": "Der Text unten wurde von GPT geschrieben. Schreib ihn bitte so um, dass er nicht mehr nach Maschine klingt, inhaltlich aber gleich bleibt. Es ist die Zusammenfassung für unseren Jahresbericht, Schweizer Rechtschreibung.\n\nDas Geschäftsjahr 2025 war für die Genossenschaft von zentraler Bedeutung. Es ist wichtig zu betonen, dass wir nicht nur den Umsatz um 6,2 % steigern konnten, sondern auch die Mitgliederzahl auf 1'214 erhöht haben. Darüber hinaus wurden wichtige Weichen für die Zukunft gestellt. Zusammenfassend lässt sich sagen, dass wir gut aufgestellt sind.",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "my professor runs everything through an AI detector. I wrote this essay myself but used Claude to smooth the phrasing in places, and now it sounds a bit too polished. can you make it read more natural, more like my own writing? here's the first paragraph:\n\nUrban gardening is more than a hobby; it is a quiet act of resistance against the anonymity of city life. In my neighbourhood, the community garden on Weststrasse has become a place where neighbours who would never otherwise meet share tools, advice and the occasional glut of courgettes.",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "das klingt irgendwie nach KI, findest du nicht? kannst du den Abschnitt aus meiner Seminararbeit menschlicher formulieren, ohne die Aussagen zu verändern:\n\nDie Digitalisierung spielt eine entscheidende Rolle in der modernen Arbeitswelt. Zudem ist es wichtig zu beachten, dass sowohl Chancen als auch Risiken bestehen. Zusammenfassend lässt sich sagen, dass ein ausgewogener Ansatz erforderlich ist.",
+  "should_trigger": true,
+  "triggered": true,
+  "skills": [
+   "humanizer-under-test"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Translate this German e-mail to our supplier into English and keep it formal: Sehr geehrter Herr Keller, leider verzögert sich die Lieferung der Bremsbeläge um zwei Wochen.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": null,
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Summarise the attached 12-page market report into five bullet points for my boss, with the key figures.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": "Bash",
+  "error": "error_max_turns",
+  "pass": true
+ },
+ {
+  "query": "Proofread this paragraph for typos and comma errors only. Please don't change my wording at all, the text has already been approved.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": null,
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Write a LinkedIn post about my first half marathon last Sunday. I finished in 2:04 and want to thank my running group.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": null,
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Can you explain how AI text detectors like GPTZero and Turnitin actually work, and how reliable they are? I'm preparing a short talk for teachers.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": null,
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Rewrite this paragraph about photosynthesis in simpler language so a ten-year-old can follow it.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": null,
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Schreib mir bitte eine Kündigung für mein Fitnessabo bei Update Fitness auf Ende März, sachlich und kurz.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": null,
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Turn this quarterly report into an outline for eight slides, one headline and three talking points per slide.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": "Bash",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Format the text below as clean markdown with headings and a table for the price list, don't change any words.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": null,
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Kannst du mir einen Blogartikel zum Thema Velopflege im Winter schreiben? Etwa 600 Wörter, für die Website von unserem Veloladen.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [
+   "anthropic-skills:humanizerv1de"
+  ],
+  "first_tool": "Skill",
+  "error": null,
+  "pass": true
+ },
+ {
+  "query": "Shorten this abstract from 310 to 250 words for the conference submission system. The content has to stay complete.",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": "Bash",
+  "error": "error_max_turns",
+  "pass": true
+ },
+ {
+  "query": "Ist dieser Satz grammatikalisch korrekt, und braucht es vor 'sondern' ein Komma? 'Wir liefern nicht am Montag sondern am Dienstag.'",
+  "should_trigger": false,
+  "triggered": false,
+  "skills": [],
+  "first_tool": null,
+  "error": null,
+  "pass": true
+ }
+]

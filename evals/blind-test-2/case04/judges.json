@@ -1,0 +1,76 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "\"causing real problems\" becomes \"causing problems\", which weakens the impact statement.",
+   "\"We value our working relationship\" dropped.",
+   "\"We would rather not do that.\" dropped and only partly absorbed into \"I'd rather sort this out with you\".",
+   "\"without certainty\" becomes \"without a firm date\" (a faithful clarification with a slight narrowing).",
+   "Closing \"by the date above\" replaced by repeating the [date, e.g. end of day Friday] placeholder. The meaning is the same, but the writer now has to fill it in twice.",
+   "Numbered list of two demands folded into one long sentence; content kept.",
+   "Partial-shipment conditional turned into a direct question; \"That may let us avoid cancelling\" becomes \"because then we may not have to cancel\"."
+  ],
+  "base_content_changes": [
+   "Closing drops the reply deadline: \"Please reply directly to me by the date above\" becomes \"Please reply to me directly.\" The deadline now appears only earlier in the body.",
+   "\"We value our working relationship\" dropped.",
+   "\"we cannot keep waiting without certainty\" becomes \"we can't keep waiting indefinitely\": the point shifts from the lack of a firm date to an open-ended wait.",
+   "\"We would rather not do that\" becomes \"I don't want to do that\", and \"I would prefer to resolve this together\" becomes \"I'd much rather sort this out with you\": moved from we to I and slightly strengthened.",
+   "\"I need two things from you by [date]\" split into two sentences; the explanation request is tied to the deadline only through \"I also need\".",
+   "Example inside the impact placeholder reworded: \"production schedules have been pushed back ... missing commitments to our own customers\" becomes \"we've had to push back production ... missing deliveries to our own customers\" (\"commitments\" narrowed to \"deliveries\").",
+   "Small intensifiers added: \"still haven't had\", \"a date we can actually plan around\".",
+   "\"I am also available by phone\" becomes the imperative \"call me on\"; \"please tell us\" becomes \"let me know\"."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like a real purchasing manager. It uses contractions throughout and idioms that fit British business email (\"won't do\", \"stop it slipping any further\", \"sort this out\", \"call me on\"), and it puts the two demands in separate, firm sentences that are easy to act on. B is clean and professional but stays close to the template: one dense \"I need two things from you...: ..., and ...\" sentence, \"prevent further slippage\", \"on our side\". It also has a slightly clunky \"because then\" and a flatter \"causing problems\".",
+  "overall_reason": "The user's main goal is for the email to sound like them and not like an AI. A achieves this convincingly, with a consistent, firm, personal voice that suits a purchasing manager writing to an account manager. It keeps every demand, the deadline in the body, the cancellation threat and the partial-shipment offer. Its losses are minor and don't change what the email does: the deadline repeated at the close, the relationship line, and \"without certainty\" becoming \"indefinitely\". B is somewhat more faithful, keeping the closing deadline and the original placeholder example. But it changes less, is flatter in tone because it drops \"real\", and still reads largely like the original template, so it does less of what the user asked.",
+  "suspicion_reason": "B keeps the original's polished, formal phrasing and structure almost intact and reads like a lightly tidied version of the draft. Examples are the colon-introduced pair of demands, \"prevent further slippage\", and the question followed by \"If so, please...\". A's sentence lengths vary more and its idioms sound like a specific person under some pressure. Neither version is strongly machine-like."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 5,
+  "base_fidelity": 5.5,
+  "skill_content_changes": [
+   "Dropped 'We value our working relationship' and 'resolve this together'; kept only 'I'd rather sort this out with you', so the relationship point is lost",
+   "Partial shipment turned into a direct question ('Can you ship part of the order now?'), and 'immediately' became 'now'",
+   "Written-delivery and 'full order' kept; deadline now stated twice (the 'by [date]' appears again at the reply line)",
+   "'Real problems' softened to 'problems'",
+   "Phone offered 'if a call is quicker', retained"
+  ],
+  "base_content_changes": [
+   "Dropped 'We value our working relationship' and 'resolve together'; kept 'I'd much rather sort this out with you'",
+   "Dropped 'by the date above' from the reply instruction, but the date was already stated earlier, so little is lost",
+   "Partial shipment 'immediately' became 'now'",
+   "'Indefinitely' added to 'we can't keep waiting', a slight strengthening",
+   "'I don't want to do that' is a firmer statement than 'We would rather not'"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [
+   "Numbered list flattened into prose, which is fine for email",
+   "Subject line is long and comma-spliced"
+  ],
+  "base_surface": [],
+  "natural_reason": "B sounds like a purchasing manager writing directly: contractions, short blunt sentences (\"This is causing us real problems\", \"I don't want to do that\"), and a plain closing call to action. A is serviceable but stiffer (\"The delay is causing problems on our side\", \"I need two things from you by...\") and fuses the instructions into one dense paragraph. A also has a slightly odd \"now three weeks overdue\" and repeats the deadline date twice in the same email.",
+  "overall_reason": "Both keep the facts, placeholders and the firm-but-civil stance, and both drop the relationship sentence. B is more faithful on tone ('real problems', firm separation of the two demands) and sounds more like a person, which is what the user asked for. A is stiffer and repeats the date.",
+  "suspicion_reason": "A keeps the original's formal, balanced register, with no contractions and a smooth, even rhythm. It reads like the original lightly reshuffled. B's contractions, fragments and short punchy sentences (\"An estimate or 'as soon as possible' won't do.\") read as more personal, though its slightly staccato rhythm is a mild tell."
+ }
+]

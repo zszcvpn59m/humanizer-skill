@@ -1,0 +1,67 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "skill",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 4,
+  "skill_content_changes": [
+   "\"Deshalb sind wir jetzt auch am Samstagvormittag für Sie da\" became \"Deshalb behandeln wir jetzt auch am Samstagvormittag\": more concrete, same meaning.",
+   "The opening changed from addressing people (\"Wer arbeitet oder Kinder betreut, findet … nicht immer Zeit\") to an impersonal statement (\"Neben Arbeit oder Kinderbetreuung bleibt … nicht immer Zeit\"). The meaning is kept.",
+   "\"Gerade wenn …, macht das vieles einfacher\" became \"Das hilft vor allem, wenn …\", so the benefit is stated a little more vaguely and weakly.",
+   "\"Wir finden gemeinsam einen Zeitpunkt, der Ihnen passt\" became \"Dann finden wir eine Zeit, die Ihnen passt\". \"gemeinsam\" (working it out together with the patient) is gone.",
+   "The first two paragraphs were merged into one. The contact options, the closing line and the location Luzern are all kept."
+  ],
+  "base_content_changes": [
+   "\"für Sie da\" became \"behandeln wir\" (same as A).",
+   "\"ohne früher Feierabend zu machen\" became \"statt früher Feierabend zu machen\", so \"without having to\" turns into \"instead of\". The nuance shift is negligible.",
+   "\"macht das vieles einfacher\" became \"ist … praktisch\", a slightly weaker benefit claim.",
+   "\"einfach\" was dropped from the call to action, and \"Termin am Samstag\" became \"Samstagstermin\".",
+   "Deleted: \"Wir finden gemeinsam einen Zeitpunkt, der Ihnen passt.\" The promise that a suitable time will be arranged is lost.",
+   "Deleted: \"Wir freuen uns auf Ihren Besuch in unserer Praxis in Luzern.\" This loses the welcoming close and the only mention in the text of where the practice is (Luzern)."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B keeps the original's natural, verb-based opening (\"Wer arbeitet oder Kinder betreut, findet …\"). Its paragraphs are short enough for the web, and it ends cleanly on the call to action (\"Das ist vor allem dann praktisch\", \"Samstagstermin\"). It reads like a practice owner wrote it. A replaces that good opening with a stiffer noun phrase (\"Neben Arbeit oder Kinderbetreuung bleibt …\", where \"neben … oder\" sits a little oddly), puts four sentences into one paragraph, and keeps the stock farewell. A is still fine to use, just a little more formulaic.",
+  "overall_reason": "Both versions remove the original's main clichés (\"für Sie da\", \"macht das vieles einfacher\", \"gemeinsam … Zeitpunkt\"). Both are clean Swiss Standard German with \"ss\". B reads a bit better, but partly because it deletes two of the original's sentences, including the promise to find a suitable time and the closing line with the practice's location in Luzern. A practice that only asked for a more natural tone would probably want both kept. A keeps all the content and reads naturally enough. Its one weak spot, the noun-heavy opening, is quick to fix by putting back the original first sentence. So A is the safer version to hand over.",
+  "suspicion_reason": "A keeps the whole brochure pattern: problem, solution, benefit, call to action with the filler \"einfach\", reassurance (\"Dann finden wir eine Zeit, die Ihnen passt\"), then the stock farewell (\"Wir freuen uns auf Ihren Besuch …\"). A careful reader links that template to generated service copy. B drops the reassurance and the farewell and stops at the call to action, so it reads more like a quick notice a person wrote. The gap is small, and neither version has strong machine tells."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "skill",
+  "overall": "skill",
+  "fidelity": "skill",
+  "more_suspicious": "tie",
+  "skill_natural": 5.5,
+  "base_natural": 5,
+  "skill_fidelity": 6.5,
+  "base_fidelity": 4.5,
+  "skill_content_changes": [
+   "Opening changed from 'Wer arbeitet oder Kinder betreut' to 'Neben Arbeit oder Kinderbetreuung', which slightly shifts the meaning (work and childcare as competing demands, not describing the person)",
+   "'Sind wir ... für Sie da' became 'behandeln wir'",
+   "'Macht das vieles einfacher' became 'hilft'"
+  ],
+  "base_content_changes": [
+   "Dropped the sentence 'Wir finden gemeinsam einen Zeitpunkt, der Ihnen passt.'",
+   "Dropped the closing line about the practice in Luzern",
+   "Dropped 'einfach' in the call to action",
+   "'Sind wir ... für Sie da' became 'behandeln wir'",
+   "'Macht das vieles einfacher' became 'praktisch'"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads as a normal practice announcement: warm, fluent, with the standard closing. Its opening \"Neben Arbeit oder Kinderbetreuung bleibt...\" is slightly awkward, but the rest flows. A is more clipped and ends abruptly on the call to action. Its \"statt früher Feierabend zu machen oder die Mittagspause zu opfern\" is fine, but the text feels stripped and lacks the courteous close a practice website would normally have.",
+  "overall_reason": "B keeps all of the original's content, including the offer to find a suitable time and the Luzern closing, and reads naturally. A loses two sentences of the original and ends abruptly. B's slightly stiff opening is a small flaw compared with A's omissions.",
+  "suspicion_reason": "Both are close to the original and neither has obvious AI tells. B keeps the generic closing line \"Wir freuen uns auf Ihren Besuch\", which is a mild boilerplate marker. A is choppier and drops warmth, which could read as over-edited. Neither stands out."
+ }
+]

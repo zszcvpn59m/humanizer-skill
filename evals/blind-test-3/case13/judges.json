@@ -1,0 +1,67 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "'den Schaden bereits zweimal telefonisch gemeldet' becomes 'schon zweimal angerufen': the calls are no longer explicitly called damage reports, though the context still makes that clear",
+   "Urgency sentence: 'kann die Reparatur nicht länger warten' becomes 'kann das nicht länger warten'. The repair is now only a vague 'das', the causal 'Da ...' turns into a loose 'und', and 'gerade' adds slight emphasis on the children's room",
+   "Subject 'Defekter Heizkörper' becomes 'Heizkörper ... kaputt' (a register change only)",
+   "'hiermit' is dropped and 'bisher' becomes 'bis heute' (meaning unchanged)"
+  ],
+  "base_content_changes": [
+   "Subject changes from the neutral 'Defekter Heizkörper' to 'immer noch defekt', which frames the mail as a follow-up. This fits the body but is a new emphasis",
+   "'den Schaden bereits zweimal telefonisch gemeldet' becomes 'schon zweimal angerufen' (as in A)",
+   "'Deshalb melde ich ihn hiermit noch einmal schriftlich' becomes 'Deshalb jetzt noch einmal schriftlich': the verb is gone, so the formal written report is now only implied",
+   "Urgency sentence: 'kann die Reparatur nicht länger warten' becomes 'Da können wir nicht noch länger warten'. The urgency moves from the repair to the tenants and is slightly stronger ('noch länger'), and 'ausgerechnet das Kinderzimmer' adds a note of frustration",
+   "'Telefonisch erreichen Sie mich' becomes 'Sie erreichen mich auch': 'telefonisch' is dropped (the placeholder implies it) and 'auch' is added"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B sounds more like a real tenant and is still polite and firm enough for a Hausverwaltung. 'aber gekommen ist bis heute niemand', 'ausgerechnet das Kinderzimmer', 'per Mail' and the clipped 'Deshalb jetzt noch einmal schriftlich.' all sound like someone who has run out of patience but stays courteous. A also reads naturally, but it keeps more of the original's formal rhythm ('melde ich den Schaden', 'Telefonisch bin ich ... erreichbar'). Its 'gerade im Kinderzimmer kann das nicht länger warten' is a little loose: 'das' has no clear referent, and the sentence reads as if the room were what cannot wait.",
+  "overall_reason": "B, by a narrow margin. Both versions keep every fact: three weeks, two phone calls, the written follow-up, winter, the children's room, the deadline of Friday 11 December (which is a Friday in 2026), the request to announce the appointment by email, and the phone placeholder. The user's actual complaint was that the mail sounds like AI, so voice decides. B has a clearer personal voice, stays courteous and firm toward the Hausverwaltung, and its subject 'immer noch defekt' usefully signals a repeat report. Where B departs from the original, it changes tone (a little added frustration, the dropped 'melde'), not facts. A is the safer and more faithful edit and could be sent as it is, but it keeps more of the original's template rhythm, and its 'gerade im Kinderzimmer kann das nicht länger warten' is slightly awkward.",
+  "suspicion_reason": "A stays closer to the polished original. It keeps the typographic en dash in the subject line, its paragraphs are evenly weighted, and it uses stock phrasing such as 'Telefonisch bin ich unter [Telefonnummer] erreichbar' and the complete 'Deshalb melde ich den Schaden jetzt noch einmal schriftlich.' B has the habits of an email typed by a person: a plain hyphen in the subject, 'per Mail', an elliptical follow-up sentence and the emotional 'ausgerechnet'. The gap is small, and most readers would accept either one as human-written."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "skill",
+  "overall": "skill",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5.5,
+  "base_natural": 5,
+  "skill_fidelity": 6.5,
+  "base_fidelity": 5.5,
+  "skill_content_changes": [
+   "'Defekter' in the subject changed to 'kaputt' (register shift only)",
+   "'bisher' changed to 'bis heute' (negligible)",
+   "'meldet ihn' changed to 'melde ich den Schaden' (same meaning)",
+   "Reasoning shortened to 'gerade im Kinderzimmer kann das nicht länger warten' (equivalent)"
+  ],
+  "base_content_changes": [
+   "Subject changed from 'Defekter Heizkörper' to 'immer noch defekt' (adds an emphasis on persistence, not a new fact)",
+   "'ist bis heute niemand gekommen' replaces 'bisher ist niemand gekommen' (slightly stronger)",
+   "'telefonisch gemeldet' reduced to 'angerufen' (acceptable)",
+   "Reasoning 'Da es inzwischen Winter ist und es um das Kinderzimmer geht' becomes 'ausgerechnet das Kinderzimmer', which adds a note of annoyance",
+   "'Da können wir nicht noch länger warten' replaces 'kann die Reparatur nicht länger warten' (shifts to a personal perspective)",
+   "'Sie erreichen mich auch unter [Telefonnummer]' - 'auch' adds a nuance that the phone is an additional channel, while the original lists email as the way to give the appointment and phone as the way to reach me"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads like a normal, polite complaint mail: clear, fluent, restrained, with no odd phrasing. A has a few colloquialisms that jar in a formal mail to a property manager (\"kaputt\", \"Da können wir nicht noch länger warten\", \"ausgerechnet das Kinderzimmer\", \"gekommen ist bis heute niemand. Deshalb jetzt noch einmal schriftlich\" as a fragment). It also switches between \"wir\" and \"ich\". These could pass as personal, but they make the tone a little too casual for this reader. B keeps \"kaputt\" in the subject but otherwise stays register-appropriate.",
+  "overall_reason": "Both keep every fact, the deadline and the placeholders. B is closer to the original and stays at the right register for a property management company. A sounds more personal, which suits \"klingt nach mir\", but its colloquial turns (\"Da können wir nicht noch länger warten\", \"ausgerechnet\") and the added emphasis in the subject push it casual and slightly beyond the original. B is the safer hand-over, but it changes little, so the user may still find it somewhat generic.",
+  "suspicion_reason": "B is smoother and more symmetrical, with tidy formulations like \"melde ich den Schaden jetzt noch einmal schriftlich\" and \"Telefonisch bin ich unter ... erreichbar\". It stays close to the original wording, so it reads as lightly edited machine text. A has more personal, slightly uneven touches (elliptical \"Deshalb jetzt noch einmal schriftlich\", \"ausgerechnet\"), which look more human. A also keeps one short fragment-like sentence that a careful reader may find a little staged."
+ }
+]

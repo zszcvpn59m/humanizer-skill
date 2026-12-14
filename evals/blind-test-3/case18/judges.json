@@ -1,0 +1,68 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 5,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "The closing line \"We're proud of this one, and very happy to see it recognised.\" is deleted entirely. The post no longer says the studio is proud or that it is pleased about the recognition.",
+   "\"Our job was to help all of them\" becomes \"We had to help all of them\" (a slight shift from describing the brief to describing an obligation; the meaning is essentially the same).",
+   "\"Museums are tricky buildings to find your way around.\" is joined to the next sentence with \", and\" (structure only).",
+   "The two thank-you sentences are merged into one and the second \"for\" is dropped (structure only)."
+  ],
+  "base_content_changes": [
+   "Opening line: \"wayfinding system\" shortened to \"wayfinding\" (minor; the work is no longer called a system).",
+   "The closing line \"We're proud of this one, and very happy to see it recognised.\" moves to the opening as \"We're really proud of this one.\" The pride is made stronger with \"really\", and \"very happy to see it recognised\" is dropped.",
+   "\"for answering more of our questions than anyone should have to\" becomes \"putting up with all our questions\". The joking exaggeration is gone, and the museum is now thanked for tolerating the questions rather than answering them.",
+   "\"trusting us with your building\" becomes \"their building\": the museum is talked about instead of addressed directly (no change of fact).",
+   "The two thank-you sentences are merged into one (structure only)."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A keeps the original's short, punchy \"Museums are tricky buildings to find your way around.\" It also puts \"We're really proud of this one.\" straight after the announcement, where a studio would naturally say it, and it fixes the clash between \"everyone at [Museum name]\" and \"your building\". B merges that punchy sentence into the list with \", and\", so paragraph 2 now opens with a 33-word sentence. B also keeps the your/their clash inside its merged thank-you, and its plain announcement says nothing about how the studio feels. B's one advantage is that it keeps the wry \"more of our questions than anyone should have to\", which A replaces with the stock phrase \"putting up with all our questions\".",
+  "overall_reason": "I would hand over A. It reads a little more naturally and keeps every part of the message: the award, the brief, both thank-yous and the pride. Most of its edits are improvements: the pride moves to the top, the pronoun is made consistent, and the doubled \"thank you\" is folded into one sentence. The cost is that A replaces the post's most human line with a stock phrase and drops \"happy to see it recognised\"; the user may want that quip back. B keeps the quip, but it deletes the pride line entirely and merges the punchiest sentence into a longer one. It also leaves the your/their clash in its long thank-you sentence. On fidelity the two are even: B keeps more of the original wording, while A keeps more of what the post actually says.",
+  "suspicion_reason": "The gap is small. Neither version has strong tells: no em dashes, no \"thrilled to announce\", no neat moral at the end. B stays closer to the text the user already thinks sounds like AI. It keeps every carefully crafted line, including the polished quip it closes on, and has no plain statement of feeling. A's short, casual \"We're really proud of this one.\" and its plainer wording read a little more like someone typing it themselves."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "tie",
+  "skill_natural": 5,
+  "base_natural": 5.5,
+  "skill_fidelity": 5,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "Drops 'We're proud of this one, and very happy to see it recognised.'",
+   "'wayfinding system' becomes 'wayfinding system' (kept), but 'Our job was to help' becomes 'We had to help', which is a small shift",
+   "'your building' kept, but 'answering more of our questions than anyone should have to' kept in a slightly altered form"
+  ],
+  "base_content_changes": [
+   "'wayfinding system' shortened to 'wayfinding'",
+   "Pride line shortened and moved to the top, and 'very happy to see it recognised' is lost",
+   "'your building' becomes 'their building'",
+   "'answering more of our questions than anyone should have to' becomes 'putting up with all our questions', which loses the humour and the thanks for answering"
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "'really' proud intensifier is slightly stronger than the original 'proud'"
+  ],
+  "skill_surface": [],
+  "base_surface": [
+   "Pronoun shift to 'their building' from 'your building', which changes the address of the thank-you slightly"
+  ],
+  "natural_reason": "B keeps the original's short, plain sentences and the \"Our job was...\" line. It also keeps the pride line, which is a natural way to end a post like this. A merges two sentences with \"and on any given day... and someone\", which makes it clunkier, and it drops the proud sentence, so the post has no warm close. B's \"putting up with all our questions\" is idiomatic, but \"We're really proud of this one\" moved to the top is slightly generic.",
+  "overall_reason": "A is closer on the thank-you wording but loses the closing pride sentence. B keeps both the pride and the thanks, with natural flow, though it loses some of the questions joke and moves the proud line to the top. For a LinkedIn award post, keeping the pride statement matters, and B reads more naturally.",
+  "suspicion_reason": "Neither version has strong AI tells. A's long run-on sentence and its cut ending feel a little edited. B's \"We're really proud of this one\" is a stock LinkedIn line, but it is plausible for a person to write."
+ }
+]

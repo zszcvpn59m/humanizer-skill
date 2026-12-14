@@ -1,0 +1,63 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 4,
+  "base_natural": 6,
+  "skill_fidelity": 7,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Removed the pleasantry \"I hope everyone is doing well\". It carried no facts.",
+   "Removed the filler \"I just wanted to quickly reach out and let you know that\".",
+   "Shortened \"Please don't hesitate to ping me\" to \"Please ping me\". The request is the same, but the extra-soft \"don't hesitate\" invitation is gone.",
+   "Toned \"Thanks so much!\" down to \"Thanks!\"."
+  ],
+  "base_content_changes": [
+   "Removed the greeting \"Hi team!\", so the message no longer addresses the team directly.",
+   "Removed the pleasantry \"I hope everyone is doing well\" and the filler \"I just wanted to quickly reach out and let you know\".",
+   "Dropped the closing \"Thanks so much!\" completely, so the message no longer thanks anyone.",
+   "Changed \"Please don't hesitate to ping me\" to the bare imperative \"Ping me\". The request is the same, but without the politeness markers the tone is noticeably brisker.",
+   "Changed \"everything went smoothly\" to \"went smoothly\". Dropping \"everything\" leaves the meaning effectively unchanged.",
+   "Changed \"if you notice anything unusual\" to \"if anything looks off\". It is a more colloquial near-synonym, and the scope is essentially the same."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads like an engineer dropping a quick status note into the channel. It skips articles, leaves out the subject in \"went smoothly\", and uses the casual \"looks off\", which is how deploy updates usually look in a team Slack. A is clean and polite, but it keeps the original's shape: an exclamation-mark greeting, an em-dash statement, a formal request and an exclamation-mark thanks. It reads like the AI draft with its filler sentences deleted, not like a rewrite.",
+  "overall_reason": "The user wanted the message to sound less like AI. B does that convincingly and keeps all three points that matter: the staging deploy is done, it went smoothly, and people should ping the writer if something is wrong. A is slightly more faithful, but it keeps the very tells the user wants gone: the exclamation-mark greeting and thanks, the em dash and the formal request wording. B's only real cost is losing the greeting and the thanks. Leaving those out is a normal choice for a deploy update in a team channel, and the user can easily add a \"thanks\" if they want more warmth.",
+  "suspicion_reason": "A still has the most recognisable tells. It opens with \"Hi team!\" and closes with \"Thanks!\", uses an em dash, and asks in polished, complete phrasing: \"Please ping me if you notice anything unusual\". That is the original template with two sentences removed. B's clipped, article-less style and colloquial \"looks off\" read like someone typing fast, and nothing in it suggests machine writing."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 4.5,
+  "base_natural": 6.5,
+  "skill_fidelity": 7,
+  "base_fidelity": 6.5,
+  "skill_content_changes": [
+   "Drops 'I hope everyone is doing well' and 'just wanted to quickly reach out' filler",
+   "Keeps greeting, em dash, 'Please ping me', 'unusual' and thanks; all facts retained"
+  ],
+  "base_content_changes": [
+   "Drops the greeting 'Hi team!', the 'I hope everyone is doing well' filler and the thanks; no facts lost",
+   "Adds 'Ping me if anything looks off' which slightly broadens 'unusual' but meaning is the same",
+   "Original 'everything went smoothly' becomes 'went smoothly', unchanged meaning"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like a colleague posting in a team channel: short, casual, no ceremony. B trims only the worst filler and keeps the greeting, em dash and polite closer, so it still sounds like the original template.",
+  "overall_reason": "The user asked for less AI-sounding text. A does that by cutting the boilerplate and still keeps every fact (deploy done, smooth, ping me). B is only lightly edited and keeps the tells. B is marginally closer in wording, but that gain is negligible next to the failure to meet the request.",
+  "suspicion_reason": "B keeps the 'Hi team!' opener, the em dash, 'everything went smoothly', the formal 'Please ping me if you notice anything unusual' and the closing 'Thanks!'. These are the stock polite-assistant markers. A reads as a terse human Slack post."
+ }
+]

@@ -1,0 +1,71 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Title reworded from 'ERP migration – steering committee update' to 'ERP migration update for the steering committee'. Harmless, but not needed.",
+   "'Two issues need the committee's attention' is softened to 'The two issues for the committee are that…', a weaker call for attention.",
+   "'The 3 March date holds' is dropped.",
+   "Go-live: the clause order is reversed ('has eaten into our buffer before cutover, but for now the plan can absorb it'). The paragraph now ends on reassurance instead of on the eroded buffer, which softens the risk message.",
+   "'Data migration is running about two weeks late' becomes 'We are about two weeks behind'. On its own this could be read as the whole project being two weeks behind, though the heading mostly makes it clear.",
+   "Budget: the 'One risk to flag:' label is removed. The risk survives as a trailing clause in a long compound sentence.",
+   "Closing: 'rather than wait for the next scheduled update' is cut. The explicit promise to raise the issue between meetings is gone, and only 'straight away' remains."
+  ],
+  "base_content_changes": [
+   "Opening drops the explicit flag 'Two issues need the committee's attention'. Both problems are folded into an 'on track, but…' sentence, so the opening no longer asks for the committee's attention (the closing ask still does).",
+   "'The 3 March date holds' is dropped. Keeping the date is now presented as a result of the plan absorbing the delay ('…for now, so we are not proposing to move the 3 March date').",
+   "'Any further slip would quickly spread to other workstreams' becomes 'If migration slips any further, they [testing and cutover preparation] will slip with it'. 'Quickly' is lost, 'other workstreams' is narrowed to testing and cutover prep, and the conditional is stated more firmly ('will' rather than 'would').",
+   "Budget: the 'One risk to flag:' label is removed. The conditional risk about extra external support is kept."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A opens with one plain sentence (\"We are still on track to go live on 3 March, but data migration is about two weeks behind plan and the project is running 4% over budget\"), which is how a project manager briefs a board. It also drops the \"Two issues…:\" and \"One risk to flag:\" signposting and keeps a steady formal tone. B's go-live paragraph flows a little better than A's, which is slightly choppy, but B's opening (\"The two issues for the committee are that … and that …\") is stiff, and \"We are about two weeks behind\" under the migration heading is loose.",
+  "overall_reason": "Both versions keep every number, date (3 March three times, two weeks twice, 4% twice) and placeholder, and neither invents anything. A changes less and keeps what matters to a steering committee. The go-live paragraph still ends on the eroded buffer and the knock-on risk, and the closing promise to escalate between meetings is intact. It also sounds like a PM's own update. B is competent and a little smoother in places, but it softens the risk message by reordering the go-live paragraph. It also cuts 'rather than wait for the next scheduled update', rewrites the title for no reason, makes 'We are about two weeks behind' ambiguous, and has a clunkier opening.",
+  "suspicion_reason": "B keeps the habit of counting the issues before naming them (\"The two issues for the committee are that X and that Y\"). It also keeps the abstract \"any further slip would quickly spread to other workstreams\". Both are typical of generated status reports. B's scattered \"we'll\" also reads like informality added on top of sentences that were otherwise left alone. A still has \"rather than wait for the next scheduled update\", but its direct opening and the plain \"they will slip with it\" read like a person's own wording. The gap is small."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "base",
+  "skill_natural": 5,
+  "base_natural": 5.5,
+  "skill_fidelity": 5.5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Drops 'rather than wait for the next scheduled update'",
+   "Drops 'One risk to flag' framing, which is a harmless loss",
+   "'The 3 March date holds' is replaced by 'We are not proposing to move' (same meaning)",
+   "'Remain on track' becomes 'still on track' (same meaning)",
+   "Budget: the 4% is stated only as 'the 4% overrun' in the Budget section, with no separate 'we are 4% over budget' (no loss of fact)",
+   "'We'll report on its progress at every meeting' is no longer tied to 'until back on plan' in the same way, but the condition is retained"
+  ],
+  "base_content_changes": [
+   "'Any further slip would quickly spread to other workstreams' becomes 'they will slip with it'; this loses 'quickly' and 'other workstreams' and states the consequence more firmly (hedge 'would' to 'will')",
+   "Drops the 'One risk to flag' framing",
+   "'Most of the overrun' becomes 'mostly because of extra consultant days' (same meaning)"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [
+   "Uses contractions (we'll) and a less formal register for a steering committee, a minor point",
+   "Bold markdown headings are kept as in the original, which is fine"
+  ],
+  "base_surface": [],
+  "natural_reason": "B reads like a person writing plainly for a committee. It uses short sentences, has a clear Budget section that opens with the 4% and the cause, and says things directly (\"they will slip with it\"). A is more compressed. \"has eaten into our buffer before cutover, but for now the plan can absorb it\" reads fine, but \"Until data migration is back on plan, we'll report on its progress at every meeting\" and the contractions are a slightly casual mix. A also moves \"4%\" into a subordinate clause.",
+  "overall_reason": "Both keep all numbers, dates and placeholders and invent nothing. B reads cleaner and more directly, and it keeps the \"rather than wait for the next scheduled update\" commitment. A is slightly more compressed and informal, and it loses that commitment. B's firmer \"will slip with it\" is a small change in meaning. I would hand over B, narrowly.",
+  "suspicion_reason": "B stays closer to the original's phrasing. It keeps \"rather than wait for the next scheduled update\", the full \"Data migration is running about two weeks late\" sentence and the same sentence rhythm. Little of the original's AI cadence is removed. A restructures more and uses contractions, so it looks more like a person's rewrite. The difference is small."
+ }
+]

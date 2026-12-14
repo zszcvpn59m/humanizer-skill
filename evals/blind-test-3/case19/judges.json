@@ -1,0 +1,51 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "base",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 7,
+  "skill_content_changes": [
+   "Consent: 'die eigentliche Befragung begann erst nach ihrer Einwilligung' (consent as a gate) becomes '… und mussten einwilligen' (consent as an obligation). In practice this means the same, but because it comes straight after 'Die Teilnahme war freiwillig', 'mussten' can be misread as compulsion. Minor.",
+   "'Für die Untersuchung wurde ein … Querschnittsdesign gewählt' becomes 'Die Untersuchung folgte einem … Querschnittsdesign', so the text no longer says the design was deliberately chosen. Negligible.",
+   "Descriptive statistics: the original has sample and key variables 'mit deskriptiven Kennwerten beschrieben'; A has the statistics 'für Stichprobe und zentrale Variablen berechnet' (describing becomes computing). 'zunächst' also no longer covers the Cronbach's alpha check. Negligible."
+  ],
+  "base_content_changes": [],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads as clean, conventional academic German. It only breaks up the colon and semicolon chains and the comma-joined main clauses, and every sentence flows the way an examiner expects. A is reworked more thoroughly and has some good moves (e.g. the gapped '…, für Zusammenhänge Korrelationsanalysen'). But its questionnaire paragraph becomes a heavy, lopsided sentence ('hatte drei Teile und erfragte im Teil zu soziodemografischen und beruflichen Angaben …, im Teil zur Schichtarbeit …', with the third part pushed into the next sentence), and it adds small rough spots such as 'vom [Datum] bis zum [Datum] vier Wochen lang' and 'mussten einwilligen' right after 'freiwillig'.",
+  "overall_reason": "B. It changes nothing of substance, keeps every figure (214, vier Wochen, drei Teile, 5 %) and every placeholder, and fixes the draft's most visible tells (colon and semicolon chaining, comma-joined main clauses) without adding a single awkward sentence. A does more to disguise the draft, but at a cost: a clumsy questionnaire paragraph and a consent sentence ('mussten einwilligen' right after 'freiwillig') that an examiner in nursing science might mark. B's weakness is that it is a light edit with half the text verbatim. A user who wants a visibly different text may still want paragraph 3 reworked, but that is a smaller job than repairing A.",
+  "suspicion_reason": "Marginally B. It leaves paragraphs 2 and 3 untouched, so it keeps the draft's most template-like features: the three-part list after a colon with matching '(u. a. …)' parentheses, 'Es handelt sich damit um …', 'wurde auf … zurückgegriffen', and an evenly smooth passive rhythm. A breaks these patterns up, and its somewhat effortful, uneven syntax reads like human revision. A methods section is such a formulaic genre, though, that neither text would draw strong suspicion."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "base",
+  "skill_natural": 4.5,
+  "base_natural": 5,
+  "skill_fidelity": 6,
+  "base_fidelity": 7,
+  "skill_content_changes": [
+   "\"mussten einwilligen\" restates the consent sequence; the original said the survey began only after consent. The meaning is nearly the same.",
+   "The questionnaire structure is rephrased as a per-part description. The content is preserved."
+  ],
+  "base_content_changes": [],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads as a clean, compact methods section with clear sentences. B's questionnaire sentence is clunky, with its repeated \"im Teil zu ... im Teil zur ...\" chain. B's other changes (\"So entstand\", \"freigeschaltet\") are fine but don't make up for it.",
+  "overall_reason": "Both keep all content and placeholders intact. A is cleaner and more faithful, with no clumsy constructions. B changed more but produced the awkward questionnaire sentence. A does change little, but what it changes is sound.",
+  "suspicion_reason": "A is almost verbatim the original. It only swaps semicolons and colons for full stops and keeps the original's tidy parallel structure and \"Es handelt sich damit um\" phrasing. B rewrote more, so it shows fewer of the original's patterns, even though one sentence is awkward."
+ }
+]

@@ -1,0 +1,79 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 4,
+  "base_natural": 6,
+  "skill_fidelity": 5,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "\"causing real problems\" weakened to \"causing problems\" (\"real\" dropped)",
+   "Dropped \"We value our working relationship, and I would prefer to resolve this together.\" This was the email's only explicit statement of goodwill toward the supplier",
+   "Dropped \"But we cannot keep waiting without certainty.\"",
+   "Partial-shipment paragraph merged into the cancellation paragraph (structure only; wording unchanged)",
+   "[Position] placeholder filled with \"Purchasing Manager\". This comes from the user's own statement, so it is not a guess",
+   "All other text is word for word the original"
+  ],
+  "base_content_changes": [
+   "Subject reworded from \"Overdue delivery of Order ... – confirmed date required by [Date]\" to \"Overdue PO ...: need a firm delivery date by [Date]\"; the meaning is the same",
+   "\"we have not received\" became \"we still haven't had\": adding \"still\" gives mild extra emphasis",
+   "Bracketed impact example reworded; \"missing commitments to our own customers\" narrowed to \"missing deliveries to our own customers\"",
+   "The numbered list (\"I need two things from you by [date]\") became prose. Both requests are kept, but only the delivery date is now tied to the deadline (\"I also need a short explanation...\"), so it is less clear that the explanation is due by the same date",
+   "\"because we have to plan around it\" became \"We need a date we can actually plan around\" (adds \"actually\")",
+   "\"We would rather not do that\" became \"I don't want to do that\" (we becomes I; slightly stronger)",
+   "\"We value our working relationship\" dropped; \"I would prefer to resolve this together\" strengthened to \"I'd much rather sort this out with you\"",
+   "\"we cannot keep waiting without certainty\" became \"we can't keep waiting indefinitely\": the point moves from the missing confirmed date to how long the wait has run",
+   "Partial-shipment request: \"please tell us\" became \"let me know\" (drops \"please\"), \"send immediately\" became \"ship ... now\", and \"may let us avoid\" became \"might mean we don't have to\" (same hedge)",
+   "\"by the date above\" dropped from the reply request in the closing",
+   "Phone line recast as \"If it's quicker to talk, call me on [phone number]\" (same content)"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like a purchasing manager chasing a late order. It uses contractions and plain verbs (\"won't do\", \"sort this out with you\", \"call me on\"), the sentence lengths vary, and the subject uses trade shorthand (\"Overdue PO\"). B is the original draft with two sentences and one word taken out. It keeps the stiff template register (\"I need two things from you by...\", numbered demands, \"prevent further slippage\", \"I am also available by phone at ... if that is quicker\"), so it does little of what the user asked.",
+  "overall_reason": "A does what the user asked: it sounds like a firm, human purchasing manager. It also keeps every request, the deadline, the cancellation threat, the partial-shipment offer and the conciliatory \"I'd rather sort this out with you\". B barely changes the voice, and most of what it does change is lost content: the goodwill sentence, the \"can't keep waiting\" line and the word \"real\". B's one useful touch is putting \"Purchasing Manager\" in the signature. Before sending A, the user may want to put back \"by the date above\" or make clear that the explanation is due by the same date.",
+  "suspicion_reason": "B keeps the original's even, formal polish with no contractions: the en-dash subject line, the \"two things\" numbered list, \"on our side\", \"further slippage\" and the balanced \"I am also available by phone ... if that is quicker\". A's direct, slightly uneven phrasing (\"won't do\", \"I don't want to do that\", \"If it's quicker to talk, call me\") reads like a person. Its only mild tell is a run of short, emphatic sentences in the third paragraph."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 4,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped 'real' from 'real problems'.",
+   "Removed 'We value our working relationship, and I would prefer to resolve this together'. The relational softening is lost, leaving only 'We would rather not do that'.",
+   "Removed 'But we cannot keep waiting without certainty', the firm closing statement of the consequence paragraph.",
+   "Changed the subject line and made it more direct, which is acceptable.",
+   "Kept the numbered list and the 'Purchasing Manager' title in the signature, which the original left as the placeholder [Position]. This is a guessed title filled in for the writer, but it matches the stated role."
+  ],
+  "base_content_changes": [
+   "Condensed the relationship sentence to 'I'd much rather sort this out with you'. The 'we value our working relationship' idea is weakened but still present.",
+   "'We cannot keep waiting without certainty' became 'we can't keep waiting indefinitely'. The meaning is nearly the same.",
+   "Added the 'in writing' phrase in a different position, with the same meaning.",
+   "Merged the two numbered demands into a paragraph with the same content.",
+   "Changed 'deliveries to our own customers' from the original 'commitments to our own customers'. This is a slight narrowing inside an example in brackets."
+  ],
+  "skill_invented": [
+   "Signature title 'Purchasing Manager' replaces the placeholder [Position]. It is consistent with the user's stated role, so it is minor."
+  ],
+  "base_invented": [],
+  "skill_surface": [
+   "Uses a markdown-style numbered list in plain email, which is acceptable in email."
+  ],
+  "base_surface": [],
+  "natural_reason": "B uses contractions and first-person phrasing (\"I need\", \"I don't want to do that\", \"call me\"), so it reads like a purchasing manager writing to a supplier. It merges the two demands into a compact paragraph. A is crisper in structure but stiffer, and its formal numbered list and \"This delay is causing problems\" read as more templated. The \"I'd much rather sort this out with you\" line in B is warm and plausible in a human email.",
+  "overall_reason": "B sounds more like a real manager and keeps the relationship-preserving stance and the \"can't keep waiting\" firmness that A drops. It also leaves the [Position] placeholder alone. A loses two sentences of content, which weakens the diplomatic side of the original, and sounds more templated. B is the one to hand over.",
+  "suspicion_reason": "A keeps the neat numbered list, \"prevent further slippage\", the formal tone with no contractions, and the \"[Briefly state the impact...]\" phrasing. This is the stock structure of an AI-drafted complaint email. B is looser and more conversational. It still has a tidy three-part structure, but its voice is less uniform."
+ }
+]

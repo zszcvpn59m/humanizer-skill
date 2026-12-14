@@ -1,0 +1,57 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "tie",
+  "skill_natural": 6,
+  "base_natural": 6.5,
+  "skill_fidelity": 6,
+  "base_fidelity": 6.5,
+  "skill_content_changes": [
+   "Closing sentence «Sie hilft euch gerne weiter.» dropped completely, so the reassurance that Sandra is happy to help is gone and the close is now a bare instruction.",
+   "«Für die Spesen vom Januar heisst das also: bis spätestens 5. Februar» shortened to «für den Januar also spätestens am 5. Februar». The deadline and the example are unchanged.",
+   "«unsere Spesen» changed to «die Spesen»: the inclusive «our» is lost, but nothing factual changes."
+  ],
+  "base_content_changes": [
+   "Closing sentence «Sie hilft euch gerne weiter.» dropped. «einfach» in «meldet euch einfach bei Sandra» partly makes up for it by keeping the easy invitation, but the explicit statement that she is happy to help is gone.",
+   "«Für die Spesen vom Januar heisst das also: bis spätestens 5. Februar» shortened to «für den Januar also bis spätestens 5. Februar». The deadline and the example are unchanged."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "Both read like a plain internal notice from a competent colleague. Each has one paragraph with the rule and the January example and one line pointing to Sandra, and both fix the same tells: the one-sentence paragraphs, the «heisst das also:» set-up and the stock closing sentence. B is slightly better because «meldet euch einfach bei Sandra» keeps a little of the friendliness the original was reaching for, so the close sounds like a colleague talking. A's «Wenn ihr Fragen habt, meldet euch bei Sandra aus der Buchhaltung.» is correct but a bit bare. A's «spätestens am 5. Februar» is slightly more conversational than B's notice-style «bis spätestens 5. Februar», which keeps the gap small.",
+  "overall_reason": "Both versions keep every fact: the start date of 1 January 2027, the app-only rule, the deadline on the 5th of the following month with 5 February as the example, Sandra from accounting, and the [Dein Name] placeholder. Neither adds anything or has a surface error: both use ss and there are no stray formatting marks. I would hand over B. It does the same humanizing work, stays slightly closer to the original wording, and «einfach» keeps the friendly close without the stock phrase, whereas A's close is a little curt. The margin is small, and A would also be fine to send.",
+  "suspicion_reason": "Both versions remove the same machine-like features: the short separate paragraphs, the colon construction and the «Sie hilft euch gerne weiter» filler. They end up with nearly identical structure. The remaining differences are single words (Ab vs. Ab dem, die vs. unsere, spätestens am vs. bis spätestens, «Wenn ihr Fragen habt» vs. «Bei Fragen … einfach»), and all of them are ordinary phrasing for an internal Swiss email. Neither gives a careful reader more reason to suspect a machine."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "tie",
+  "skill_natural": 5.5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped the sentence 'Sie hilft euch gerne weiter.'",
+   "'unsere Spesen' became 'die Spesen'; 'bis spätestens' became 'spätestens am'"
+  ],
+  "base_content_changes": [
+   "Dropped the sentence 'Sie hilft euch gerne weiter.'",
+   "'bis spätestens 5. Februar' kept; the two paragraphs were merged"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like a short mail from a colleague: \"unsere Spesen\", \"Bei Fragen meldet euch einfach bei Sandra\", and a flowing second sentence. B is also fine, but \"Ab 1. Januar\" without article and \"Wenn ihr Fragen habt, meldet euch bei Sandra\" are a bit more stripped and administrative. A is slightly warmer and more in the original's register.",
+  "overall_reason": "Both keep every fact (1 Jan 2027, 5th of the following month, 5 Feb, Sandra in accounting) and drop only the friendly closing sentence. A keeps \"unsere Spesen\" and a slightly warmer tone, so it sounds a little more like a person writing to colleagues. The difference is small.",
+  "suspicion_reason": "Both are short, plain and lightly trimmed, with no typical machine phrases. A's \"einfach\" is a mild filler, B's \"rechnen wir die Spesen\" is slightly more clipped. Neither stands out."
+ }
+]

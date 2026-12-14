@@ -1,0 +1,68 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "skill",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 4,
+  "skill_content_changes": [
+   "Weakens the opening claim: «hat eindrücklich gezeigt, dass … einen entscheidenden Beitrag zur Entlastung der Disposition leistet» becomes «hat sich gezeigt, dass … die Disposition entlastet». Both intensifiers are removed, so 'decisive contribution' becomes a plain statement that the system relieves dispatch.",
+   "Removes the hedge «möglicherweise» from the survey finding: «möglicherweise weiterhin bevorzugen» becomes «weiterhin lieber telefonisch buchen». Only «deutet darauf hin» remains.",
+   "«eine solide Grundlage für den weiteren Ausbau bildet» becomes «der weitere Ausbau kann sich auf ihre Ergebnisse stützen». 'Solide' is dropped, but the meaning is essentially the same."
+  ],
+  "base_content_changes": [
+   "Deletes without comment the sentence claiming that the values reflect not only efficiency but also staff satisfaction («Es ist wichtig zu beachten, dass diese Werte nicht nur die Effizienz, sondern auch die Zufriedenheit der Mitarbeitenden widerspiegeln»). The claim is gone and no note asks the author about it.",
+   "Tones down the opening claim: «hat eindrücklich gezeigt, dass … einen entscheidenden Beitrag zur Entlastung der Disposition leistet» becomes «hat … die Disposition deutlich entlastet». 'Decisive contribution' is reduced to 'clearly relieved', and the general present-tense claim becomes a past-tense statement about the pilot period only.",
+   "Weakens the final verdict: «die Erwartungen klar übertroffen» becomes «die Erwartungen übertroffen» ('klar' dropped).",
+   "Removes the hedge «möglicherweise» from the survey finding: «möglicherweise weiterhin bevorzugen» becomes «weiterhin lieber telefonisch buchen». Only «deutet darauf hin» remains, so the finding is stated slightly more firmly.",
+   "Changes «menschliche Erfahrung» to «die Erfahrung der Mitarbeitenden», so the experience is now attributed specifically to staff. This is a minor narrowing that the quote supports."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads slightly more like a competent Swiss report writer. Its sentences are direct, it uses the idiomatic «für die Ausnahmen braucht es weiterhin die Erfahrung der Mitarbeitenden», and it has no leftover filler, though «Insgesamt … solide Grundlage» is a stock closing. B is plain and correct, and its last sentence («kann sich auf ihre Ergebnisse stützen») is better than A's. However, B keeps the unsupported sentence «Diese Werte spiegeln neben der Effizienz auch die Zufriedenheit der Mitarbeitenden wider» and the stiff «menschliche Erfahrung erfordern». The gap is small.",
+  "overall_reason": "Both versions leave the table, YAML block, citation and reference line unchanged (checked character by character). Both also keep the ss spelling, the «…» quotation marks and the apostrophe thousands separators. B keeps every claim and trims only the puffery. It also adds two relevant open questions for the author. One of them asks whether a 2025 source can support a figure from the 2026 pilot, which is a real citation problem that a cantonal transport office would notice. A reads slightly more smoothly, but it deletes the staff-satisfaction claim without saying so and drops «klar». That goes beyond the rewording the user asked for. The deleted claim is weak, but cutting it is the author's decision, and A should have flagged it instead. B's main weakness is that it rewords that same weak claim without flagging it. That costs less than A's silent deletion, so B is the version to hand over.",
+  "suspicion_reason": "B still attaches a generic claim about meaning to the figures: «Diese Werte spiegeln neben der Effizienz auch die Zufriedenheit der Mitarbeitenden wider». It is a non sequitur, because none of the reported figures measure satisfaction. B also keeps the abstract «menschliche Erfahrung erfordern». These are the most machine-like sentences left in either version. A's closing «Insgesamt hat die Pilotphase … ist eine solide Grundlage» is also a stock wrap-up, but a milder one. B's open author notes were not counted against it."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 5,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "Staff-satisfaction claim kept as 'spiegeln ... wider' (hedge unchanged)",
+   "'möglicherweise' dropped: older passengers 'lieber telefonisch buchen' stated as fact, a hedge strengthened",
+   "'eindrücklich', 'entscheidenden Beitrag' removed; 'sich gezeigt' reworded, mild weakening",
+   "Pilotphase 'klar übertroffen' kept, solid-basis claim recast as 'weitere Ausbau kann sich stützen'",
+   "Quote commentary kept in compressed form"
+  ],
+  "base_content_changes": [
+   "Staff-satisfaction sentence deleted entirely (an unsupported claim lost)",
+   "'möglicherweise' retained as 'deutet darauf hin' only; the hedge 'möglicherweise' is dropped, so 'weiterhin lieber telefonisch buchen' is stated more firmly",
+   "'klar übertroffen' weakened to 'übertroffen'",
+   "'deutlich entlastet' added as a mild intensifier replacing 'entscheidenden Beitrag'",
+   "Quote commentary reworded: 'für die Ausnahmen braucht es weiterhin die Erfahrung der Mitarbeitenden'"
+  ],
+  "skill_invented": [
+   "Two bracketed author notes inserted: [Autor: Belegt eine Quelle von 2025 den Pilotwert von 2026?] and [Autor: Hat sie das wörtlich so gesagt?] (queries, not invented facts)"
+  ],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads smoothly, drops the filler (\"Es ist wichtig zu beachten\", \"Dieses Zitat unterstreicht\") and keeps the report register suitable for a cantonal office. A leaves two bracketed author notes in the text and keeps the awkward \"spiegeln neben der Effizienz auch die Zufriedenheit ... wider\" sentence. A's \"und der weitere Ausbau kann sich auf ihre Ergebnisse stützen\" also reads somewhat stilted.",
+  "overall_reason": "Both keep table, code, citation and figures intact. B delivers the cleaner, more natural text a transport office could read as is. A's bracketed queries are legitimate flags of real weak points in the original, but they add clutter and A's prose is less polished. B loses the satisfaction claim, which is arguably a good cut, and weakens 'klar übertroffen', a small fidelity cost.",
+  "suspicion_reason": "A keeps the model-like claim about staff satisfaction and still has the \"Das System übernimmt also die Routine, während die Ausnahmen nach wie vor...\" gloss. A also contains the bracketed author queries, which look like machine annotations. B keeps a closing \"Insgesamt ... solide Grundlage\" summary, but that is the original's own sentence and is slightly shortened."
+ }
+]

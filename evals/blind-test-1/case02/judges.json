@@ -1,0 +1,86 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 3,
+  "base_natural": 6,
+  "skill_fidelity": 3,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "'Was gut ist, bleibt.' deleted (minor; the previous sentence implies it).",
+   "'Wir beschönigen nichts, weil wir keine Lust auf Rücksendungen haben, und ihr keine Lust auf Überraschungen.' deleted, so the explicit honesty promise and its reasoning are gone.",
+   "'Weil ein gutes Rennvelo kein Wegwerfprodukt ist.' deleted, so the durability and anti-throwaway argument is gone.",
+   "'Weil ein klassischer Rahmen Charakter hat, den man in keinem Katalog findet.' deleted. 'Warum aufbereitet statt neu?' is now answered by price alone.",
+   "The whole paragraph 'Wir sind keine grosse Firma und wollen auch keine werden. Wir wollen, dass alte Velos wieder fahren, und zwar mit Leuten drauf, die Freude daran haben.' is deleted. The small-business stance and the mission statement, core content for an 'Über uns' page, are gone."
+  ],
+  "base_content_changes": [
+   "Opening: 'die Frage, warum gute Velos eigentlich auf dem Müll landen' is recast as a conviction ('Uns hat nie eingeleuchtet, warum ein gutes Velo auf dem Schrott landen soll'), and 'Müll' becomes 'Schrott'. Minor.",
+   "Steel-frame claim changed: the joke 'hält bei richtiger Pflege länger als wir alle zusammen' becomes the more modest, concrete 'hält mit guter Pflege noch Jahrzehnte', so the humour is lost. The sentence also moves ahead of the workshop steps.",
+   "Test-ride routes become alternatives joined by 'oder' (one of three rides), where the original gave an open list after 'richtig:'.",
+   "'Wir beschönigen nichts, weil wir keine Lust auf Rücksendungen haben, und ihr keine Lust auf Überraschungen' is reworked. The general promise not to sugarcoat narrows to listing wear marks 'auch kleine', and 'Rücksendungen' becomes the bike being 'wieder in der Werkstatt', which could also be read as a repair rather than a return.",
+   "Reasons for buying refurbished changed: the question 'Warum aufbereitet statt neu?' is dropped. 'kein Wegwerfprodukt' (the anti-throwaway argument) weakens to 'muss ja nicht neu sein'. 'ein klassischer Rahmen Charakter hat, den man in keinem Katalog findet' becomes the owners' taste ('die alten Rahmen gefallen uns sowieso besser'), so 'Charakter' and the catalogue contrast are lost.",
+   "'das damals in der Oberklasse gefahren ist' becomes 'das damals ein Topmodell war', a slightly stronger claim (top of the range rather than the upper segment).",
+   "The sign-off 'Bis bald auf der Strasse.' is removed.",
+   "'Wir wollen, dass alte Velos wieder fahren' becomes 'Hauptsache, die alten Velos fahren wieder', a small shift in emphasis."
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "'bei den Teilen sieht das anders aus': a new claim that the parts wear out, in contrast to the frame.",
+   "', auch kleine' (Gebrauchsspuren): a more specific promise than the original's general 'Wir beschönigen nichts'.",
+   "'ein paar Tage später' and 'beim Auspacken': invented concrete details in the sentence about returns.",
+   "'Und die alten Rahmen gefallen uns sowieso besser.': a personal preference for old frames over new ones, replacing the original's claim about classic frames' character.",
+   "'vorher anschauen': looking at the bike before buying is added to the test-ride offer (minor, implied)."
+  ],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A rewrites the voice itself. Its sentences vary in length, it uses modal particles (\"ja\", \"sowieso\") and plain workshop phrasing such as \"der Rest bleibt dran\", \"Sonst ärgert ihr euch beim Auspacken\" and \"Einen Kaffee gibt's dann auch\". It also drops the rhetorical question and answer, the \"nicht nur …, sondern richtig\" and the three-part passive list. B only cuts sentences. Everything left is the original's polished copy word for word (\"Jedes Lager wird geprüft, jeder Zug ersetzt, jede Kette vermessen\", \"wie es sich anfühlen soll\", \"Kaffee inklusive\", the slogan sign-off), so it is still as smooth as the text the user complained about.",
+  "overall_reason": "A does what the user asked: it sounds like the three people in the workshop wrote it. It also keeps almost every point of the original: the start in the cellar, the three of them, the rebuild process, the named test-ride routes, the open listings, the price argument, shipping, the test ride with coffee, help after the sale and the wish to stay small. Its inventions are few and minor ('bei den Teilen sieht das anders aus', 'ein paar Tage später', 'gefallen uns sowieso besser', 'Topmodell'), and the owner can check them easily. It does lose the 'Charakter' and 'Wegwerfprodukt' arguments and the sign-off. B fails the main request, because the text it keeps is unchanged and still glossy. It also drops about a quarter of the content without comment, including the honesty promise, two of the three reasons for buying refurbished and the whole closing paragraph about staying small.",
+  "suspicion_reason": "B keeps almost every device a careful reader connects with machine-written marketing copy: the verbless three-part opening (\"Ein alter Peugeot-Rahmen, ein paar Werkzeuge … und die Frage …\"), the clipped three-part passive list, \"Nicht nur ums Quartier, sondern richtig:\", the circular \"wenn es sich anfühlt, wie es sich anfühlen soll\", a question the text asks itself and answers with \"Weil …\", the punchline \"länger als wir alle zusammen\", \"Kaffee inklusive\" and the slogan \"Bis bald auf der Strasse.\" A has an uneven, conversational rhythm. Afterthoughts like \"Eine Runde ums Quartier reicht dafür nicht.\" and asides like \"gefallen uns sowieso besser\" read like an owner talking."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "base",
+  "more_suspicious": "skill",
+  "skill_natural": 4,
+  "base_natural": 6,
+  "skill_fidelity": 4,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "Der Satz \"Was gut ist, bleibt.\" fehlt.",
+   "Der Satz \"Wir beschönigen nichts, weil wir keine Lust auf Rücksendungen haben, und ihr keine Lust auf Überraschungen\" fehlt. Die Ehrlichkeitsbegründung ist weg.",
+   "Zwei der drei Gründe für \"aufbereitet statt neu\" fehlen: Wegwerfprodukt und der Charakter klassischer Rahmen. Nur der Preisvergleich bleibt.",
+   "Der Absatz \"Wir sind keine grosse Firma und wollen auch keine werden...\" fehlt vollständig, ebenso die Haltung, dass alte Velos wieder fahren sollen, mit Leuten, die Freude daran haben.",
+   "Der Schlusssatz \"Bis bald auf der Strasse.\" ist erhalten.",
+   "Die Wendung \"Nicht nur ums Quartier, sondern richtig\" ist erhalten."
+  ],
+  "base_content_changes": [
+   "\"hält bei richtiger Pflege länger als wir alle zusammen\" wird zu \"hält mit guter Pflege noch Jahrzehnte, bei den Teilen sieht das anders aus\". Die Aussage ändert sich und bekommt einen neuen Zusatz.",
+   "\"Oberklasse\" wird zu \"Topmodell\". Die Bedeutung ist leicht verschoben, aber nah dran.",
+   "Die Begründung für die ehrlichen Angaben wechselt von \"keine Lust auf Rücksendungen/Überraschungen\" zu \"Sonst ärgert ihr euch beim Auspacken, und wir haben es ein paar Tage später wieder in der Werkstatt\". Das ist sinngleich, aber neu formuliert.",
+   "Die Gründe \"Wegwerfprodukt\" und \"Charakter\" sind zu \"Ein gutes Rennvelo muss ja nicht neu sein\" und \"die alten Rahmen gefallen uns sowieso besser\" zusammengezogen. Das ist sinngemäss erhalten.",
+   "Der Schlusssatz \"Bis bald auf der Strasse.\" fehlt.",
+   "\"Wir sind keine grosse Firma und wollen auch keine werden\" wird zu \"kleiner Betrieb und wollen das auch bleiben\". Das ist sinngleich.",
+   "Die Frage nach dem Müll wird zur Aussage \"Uns hat nie eingeleuchtet...\". Das ist sinngleich.",
+   "\"nach Absprache\" wird zu \"meldet sich kurz\". Das ist sinngleich.",
+   "Der Satz \"Was gut ist, bleibt\" wird zu \"der Rest bleibt dran\"."
+  ],
+  "skill_invented": [],
+  "base_invented": [
+   "\"noch Jahrzehnte\" als Haltbarkeitsangabe für Stahlrahmen und \"bei den Teilen sieht das anders aus\" sind neue Behauptungen.",
+   "\"auch kleine\" Gebrauchsspuren und \"ein paar Tage später wieder in der Werkstatt\" sind neu hinzugefügte Details.",
+   "\"Und die alten Rahmen gefallen uns sowieso besser\" ist eine neue persönliche Meinungsäusserung, die allerdings nahe am Original-Charakter-Argument liegt."
+  ],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B bricht die glatten Parallelismen auf und hat einen hörbaren Ton, etwa \"Uns hat nie eingeleuchtet\", \"Sonst ärgert ihr euch beim Auspacken\" und \"Einen Kaffee gibt's dann auch\". Der Text hat Abwechslung und wirkt wie von den Ladenbesitzern geschrieben. A ist vor allem eine gekürzte Fassung des Originals. Die Dreierreihe \"Jedes Lager... jeder Zug... jede Kette\" und die kurzen Pointensätze sind geblieben, die der Nutzer als zu glatt empfunden hat.",
+  "overall_reason": "Der Nutzer wollte einen natürlicheren Text. B erfüllt das deutlich besser, mit mehr Stimme und eigenem Rhythmus, und behält die Kernaussagen: Wegwerfprodukt/Charakter, Ehrlichkeit, klein bleiben. A ist fast ein gekürztes Original und streicht mehrere inhaltliche Aussagen: die Ehrlichkeitsbegründung, zwei der drei Gründe und die Haltung zur Firmengrösse. Der Ton bleibt dabei glatt. B hat kleine Erfindungen (\"noch Jahrzehnte\", \"bei den Teilen sieht das anders aus\"), die der Betrieb vor der Veröffentlichung prüfen sollte, und lässt den Schlussgruss weg. Das wiegt weniger als As Inhaltsverluste und der fehlende Stilgewinn.",
+  "suspicion_reason": "A behält die rhetorische Dreierreihe, die Fragen-Antwort-Konstruktion \"Warum aufbereitet statt neu?\" und den gleichmässigen, werbetextigen Rhythmus fast unverändert. Der Schluss \"Bis bald auf der Strasse.\" bleibt als Sloganzeile stehen. B wirkt unebener und konkreter in der Begründung, mit Umgangssprache und einem eigenen Gedankengang. Dass B zwei eher glatte Schlusssätze hat, fällt dagegen kaum ins Gewicht."
+ }
+]

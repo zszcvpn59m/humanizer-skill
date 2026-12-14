@@ -1,0 +1,66 @@
+[
+ {
+  "judge": "opus",
+  "skill_is": "B",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "skill",
+  "more_suspicious": "skill",
+  "skill_natural": 5,
+  "base_natural": 6,
+  "skill_fidelity": 6,
+  "base_fidelity": 5,
+  "skill_content_changes": [
+   "'Thanks for being flexible!' becomes a plain 'Thanks,', so the acknowledgement of the team's flexibility is lost.",
+   "The 'Heads-up:' opener is dropped (framing only).",
+   "'causes a conflict' becomes 'doesn't work for you', a slight broadening.",
+   "'same time, same agenda' is recast as 'including the time and agenda'. The two items now read as examples rather than as the elaboration, but the meaning is essentially preserved."
+  ],
+  "base_content_changes": [
+   "Drops the blanket 'Everything else stays the same'. Only the time and agenda are now confirmed as unchanged, so the venue and other logistics are not explicitly covered. That matters a little because a venue problem caused the change.",
+   "'Thanks for being flexible!' becomes a plain 'Thanks,', so the acknowledgement of the team's flexibility is lost.",
+   "'so we had to reschedule' is dropped. The necessity is now only implied by 'so'.",
+   "The 'Heads-up:' opener is dropped (framing only).",
+   "'if the new date causes a conflict for you' becomes 'if the 14th doesn't work for you', which is slightly broader than a scheduling conflict but essentially the same request.",
+   "The reason now comes before the news (order change only, meaning unchanged)."
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "A reads like a quick note from a manager. \"The venue double-booked us, so Friday's offsite is moving to the 14th. Same time, same agenda.\" is how people actually talk, and the email splits cleanly into what changed and what you need to do. B is also natural, but \"Everything else stays the same, including the time and agenda\" is wordier and a little stiff. Its paragraph break also puts the \"nothing else changes\" information in with the request, which is a slightly odd grouping.",
+  "overall_reason": "The user's goal is for the email to sound like them and less like an AI, and A does that better. It is crisp, conversational and logically grouped. B is slightly more faithful because it keeps the blanket \"everything else stays the same\" and the explicit \"had to\", but the margin is small. A's \"Same time, same agenda\" still carries the two specifics the original listed, and context implies the venue stays the same. Both versions drop the \"thanks for being flexible\" line equally, and the user may want it back in either one.",
+  "suspicion_reason": "The difference is small, and neither version would raise much suspicion. B keeps more of the original's careful phrasing (\"Everything else stays the same\", \"the new date\"), and \"including the time and agenda\" spells out in a full sentence what a person would usually say as a fragment. A's terse fragment and repeated concrete date (\"the 14th\") read more like a person typing quickly."
+ },
+ {
+  "judge": "sonnet",
+  "skill_is": "A",
+  "natural": "base",
+  "overall": "base",
+  "fidelity": "tie",
+  "more_suspicious": "skill",
+  "skill_natural": 5.5,
+  "base_natural": 6.3,
+  "skill_fidelity": 6,
+  "base_fidelity": 6,
+  "skill_content_changes": [
+   "Dropped 'Thanks for being flexible!'",
+   "Dropped 'Heads-up'",
+   "'causes a conflict' became 'doesn't work for you' (same meaning)",
+   "'same time, same agenda' became 'the time and agenda' (same meaning)"
+  ],
+  "base_content_changes": [
+   "Dropped 'Thanks for being flexible!'",
+   "Dropped 'Heads-up'",
+   "'new date causes a conflict' became 'the 14th doesn't work' (same meaning)",
+   "Reordered so the cause comes first (no meaning change)"
+  ],
+  "skill_invented": [],
+  "base_invented": [],
+  "skill_surface": [],
+  "base_surface": [],
+  "natural_reason": "B reads like a quick note from a colleague: it leads with the cause and the change and has no leftover filler. A is fine but reads a bit stiffer (\"We've had to\", \"Everything else stays the same, including the time and agenda\"). B's compact \"Same time, same agenda.\" is the original's own phrasing and sounds natural.",
+  "overall_reason": "Both keep every fact (venue double-booking, Friday's offsite moving to the 14th, same time and agenda, update calendars, flag conflicts) and invent nothing. B is tighter and more conversational, and it keeps the original's \"same time, same agenda\" wording. B is the one I would hand over.",
+  "suspicion_reason": "A is slightly more formal and templated (\"We've had to move...\", \"including the time and agenda\"). B's fragments and direct ordering look more like a person. Neither has obvious AI tells, and both dropped the \"Heads-up\" opener and \"Thanks for being flexible!\"."
+ }
+]
